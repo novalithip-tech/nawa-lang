@@ -1,0 +1,34 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "20"}
+      - name: lenscheck copy is identical to the tool
+        run: cmp nawa/lenscheck.py tools/lenscheck/lenscheck.py
+      - name: check the examples (contacts and chain strict; genelab with --lax; kitchen is an executor corpus that the checker refuses)
+        run: |
+          for f in contacts chain; do python3 nawa/nawa.py check nawa/examples/$f.nawa --today 2026-12-02 --pin > /dev/null || { echo "FAIL $f"; exit 1; }; done
+          python3 nawa/nawa.py check nawa/examples/genelab.nawa --today 2026-12-02 --lax > /dev/null
+      - name: genome of contacts equals the conformance copy
+        run: python3 nawa/nawa.py check nawa/examples/contacts.nawa --today 2026-12-02 --pin --out c.json > /dev/null && cmp c.json nawa/conformance/contacts.genome.json
+      - name: conformance, Python executor
+        run: sh tools/conformance/run_conformance.sh "python3 nawa/ribosome.py" nawa/conformance
+      - name: conformance, JavaScript executor
+        run: sh tools/conformance/run_conformance.sh "node nawa/ribosome_port.mjs" nawa/conformance
+      - name: lenscheck refuses the flawed lens and accepts the fixed one
+        run: |
+          if python3 tools/lenscheck/lenscheck.py tools/lenscheck/examples/contacts_d1_flawed.py > /dev/null; then echo "flawed lens accepted"; exit 1; fi
+          python3 tools/lenscheck/lenscheck.py tools/lenscheck/examples/contacts_fixed.py > /dev/null
+      - name: installed commands
+        run: |
+          pip install .
+          nawa-check nawa/examples/contacts.nawa --today 2026-12-02 --pin --out d.json > /dev/null && cmp d.json nawa/conformance/contacts.genome.json
+          echo '{"cmd":"export","args":{}}' | nawa-run d.json
+          if lenscheck tools/lenscheck/examples/contacts_d1_flawed.py > /dev/null; then exit 1; fi
+          echo '{"cmd":"export","args":{}}' | node bin/nawa-run-js.mjs d.json
