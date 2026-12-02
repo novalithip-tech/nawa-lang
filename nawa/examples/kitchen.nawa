@@ -1,0 +1,234 @@
+genome kitchen
+
+# Conformance program: every expression form and built-in is reachable through a command.
+
+type Pair
+  a: Int
+  b: Str?
+end
+
+type StrInfo
+  n: Int
+  lower: Str
+  upper: Str
+  trimmed: Str
+  chars: List[Str]
+  codes: List[Int]
+  first_code: Int?
+  parsed: Int?
+end
+
+type Str2Info
+  has: Bool
+  idx: Int?
+  starts: Bool
+  ends: Bool
+  cat: Str
+  cmp3: Int
+  parts: List[Str]
+  lt: Bool
+  ge: Bool
+  eq: Bool
+  ne: Bool
+end
+
+type IntInfo
+  total: Int
+  diff: Int
+  prod: Int
+  quot: Int?
+  rem: Int?
+  lo: Int
+  hi: Int
+  mag: Int
+  neg: Int
+  text: Str
+  ch: Str?
+  cmp3: Int
+  le: Bool
+  gt: Bool
+end
+
+type ListInfo
+  n: Int
+  sorted: List[Str]
+  rev: List[Str]
+  uniq: List[Str]
+  head: Str?
+  tail: Str?
+  at: Str?
+  taken: List[Str]
+  dropped: List[Str]
+  joined: Str
+  has: Bool
+  more: List[Str]
+  genesort: List[Str]
+end
+
+type MapInfo
+  n: Int
+  keys: List[Str]
+  vals: List[Int]
+  got: Int?
+  has: Bool
+  put: Map[Int]
+  del: Map[Int]
+end
+
+type OptInfo
+  is_s: Bool
+  is_n: Bool
+  dflt: Str
+  w: Int
+  both: Str
+  either: Bool
+  same: Bool
+  lifted: Str?
+end
+
+type CompInfo
+  mapped: List[Int]
+  filtered: List[Str]
+  anyv: Bool
+  allv: Bool
+  cnt: Int
+  found: Str?
+  folded: Str
+  sorted_by: List[Pair]
+end
+
+schema Item 1
+  name: Str
+  qty: Int
+end
+
+schema Item 2
+  name: Str
+  qty: Int
+  note: Str?
+  check qty >= 0
+  check len(name) >= 1
+end
+
+lens Item 1 -> 2
+  why "version 2 adds an optional note"
+  up(o)
+    return Item@2{name: o.name, qty: o.qty, note: none}
+  down(n)
+    return Item@1{name: n.name, qty: n.qty}
+  down forgets note
+  on_invalid quarantine
+end
+
+gene sorted_strs(xs: List[Str]) -> List[Str]
+  why "fast uses the platform sort; slow inserts one by one using cmp"
+  allele fast
+    return sort(xs)
+  allele slow safe
+    return (fold acc = [] for x in xs do ((for a in acc where cmp(a, x) <= 0 yield a) ++ [x] ++ (for b in acc where cmp(b, x) > 0 yield b)))
+end
+
+state
+  truth items: List[Item] = []
+  truth by_key: Map[Item] = map_empty()
+  truth counter: Int = 0
+  truth notes: List[Str] = []
+  derived total: Int = sum(for i in items yield i.qty)
+  derived names: List[Str] = sort(for i in items yield i.name)
+end
+
+command str_info(s: Str) -> StrInfo
+  ok StrInfo{n: len(s), lower: ascii_lower(s), upper: ascii_upper(s), trimmed: trim(s), chars: chars(s), codes: codes(s), first_code: code(s), parsed: parse_int(s)}
+end
+
+command str2(a: Str, b: Str) -> Str2Info
+  ok Str2Info{has: contains(a, b), idx: index_of(a, b), starts: starts_with(a, b), ends: ends_with(a, b), cat: a ++ b, cmp3: cmp(a, b), parts: split(a, b), lt: a < b, ge: a >= b, eq: a == b, ne: a != b}
+end
+
+command str_slice(s: Str, i: Int, j: Int) -> Str
+  ok slice(s, i, j)
+end
+
+command ints(a: Int, b: Int) -> IntInfo
+  ok IntInfo{total: a + b, diff: a - b, prod: a * b, quot: div(a, b), rem: mod(a, b), lo: min(a, b), hi: max(a, b), mag: abs(a), neg: -a, text: to_str(a), ch: from_code(a), cmp3: cmp(a, b), le: a <= b, gt: a > b}
+end
+
+command lists(xs: List[Str], i: Int, x: Str) -> ListInfo
+  ok ListInfo{n: len(xs), sorted: sort(xs), rev: reverse(xs), uniq: distinct(xs), head: first(xs), tail: last(xs), at: get(xs, i), taken: take(xs, i), dropped: drop(xs, i), joined: join(xs, x), has: contains(xs, x), more: append(xs, x) ++ xs, genesort: sorted_strs(xs)}
+end
+
+command int_list(xs: List[Int]) -> List[Int]
+  ok sort(xs) ++ [sum(xs)]
+end
+
+command maps(m: Map[Int], k: Str, v: Int) -> MapInfo
+  ok MapInfo{n: len(m), keys: map_keys(m), vals: map_values(m), got: map_get(m, k), has: map_has(m, k), put: map_put(m, k, v), del: map_del(m, k)}
+end
+
+command opts(a: Str?, b: Int?) -> OptInfo
+  ok OptInfo{is_s: is_some(a), is_n: is_none(a), dflt: a ?: "dflt", w: (when b is v then v + 1 else -1), both: (if is_some(a) and not is_none(b) then "both" else "not both"), either: is_some(a) or is_some(b), same: a == none, lifted: (if is_some(b) then some("s") else a)}
+end
+
+command comps(xs: List[Str], ps: List[Pair]) -> CompInfo
+  ok CompInfo{mapped: (for x in xs yield len(x)), filtered: (for y in xs where len(y) > 1 yield y ++ "!"), anyv: (any z in xs where z == ""), allv: (all w in xs where len(w) < 5), cnt: (count c in xs where starts_with(c, "a")), found: (find f in xs where contains(f, "b")), folded: (fold acc = "" for g in xs do acc ++ "[" ++ g ++ "]"), sorted_by: (sort p in ps by p.b ?: "", p.a)}
+end
+
+command recs(p: Pair) -> List[Pair]
+  ok [p, p with {a: p.a + 1}, Pair{a: 0, b: none}, p with {b: "x"}]
+end
+
+command optlist(xs: List[Int?]) -> Int
+  ok (count x in xs where is_none(x))
+end
+
+command nested(m: Map[List[Pair]]) -> List[Str]
+  ok (for k in map_keys(m) yield k ++ "=" ++ to_str(len(map_get(m, k) ?: [])))
+end
+
+command put_item(item: Item) -> Int errors too_many
+  require len(items) < 5 else too_many
+  set items = append(items, item)
+  set counter = counter + 1
+  ok total
+end
+
+command key_item(k: Str, item: Item) -> Int
+  set by_key = map_put(by_key, k, item)
+  ok len(by_key)
+end
+
+command note(s: Str) -> List[Str]
+  let n2 = append(notes, s)
+  set notes = n2
+  ok names ++ n2
+end
+
+command get_state() -> List[Int]
+  ok [counter, total, len(items), len(by_key), len(notes)]
+end
+
+command export_old() -> List[Item@1]
+  ok (for i in items yield migrate_down(i, 1))
+end
+
+command upgrade(o: Item@1) -> Item
+  ok migrate_up(o)
+end
+
+command blowup(n: Int) -> Int
+  ok (fold acc = n for x in [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] do acc * acc)
+end
+
+command grow(s: Str) -> Int
+  ok len(fold acc = s for x in [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] do acc ++ acc)
+end
+
+command guarded(a: Int, s: Str) -> Str errors negative, empty
+  require a >= 0 else negative
+  require s != "" else empty
+  ok s ++ to_str(a)
+end
+
+expires "2027-03-15" sync_cert "example: TLS certificate of the sync server"
+expires "2026-12-25" api_key "example: partner API key"
+expires "2027-03-15" a_cert "example: another certificate on the same day"

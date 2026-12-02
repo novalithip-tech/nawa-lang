@@ -1,0 +1,158 @@
+{
+ "total": {
+  "n": 6432,
+  "found": 3489,
+  "py_js": 0,
+  "py_nawapy": 0,
+  "py_nawajs": 0
+ },
+ "by_kind": {
+  "real": {
+   "n": 704,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 704
+  },
+  "drop_first": {
+   "n": 704,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 184
+  },
+  "drop_last": {
+   "n": 704,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 133
+  },
+  "extend_left": {
+   "n": 695,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 695
+  },
+  "extend_right": {
+   "n": 704,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 704
+  },
+  "nbsp_tabs": {
+   "n": 704,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 704
+  },
+  "upper": {
+   "n": 704,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 74
+  },
+  "random_slice": {
+   "n": 1500,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 282
+  },
+  "stopwords_only": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 0
+  },
+  "proclitic": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 0
+  },
+  "kelvin": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 1
+  },
+  "dotted_I": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 1
+  },
+  "non_nfc": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 1
+  },
+  "nfc_vs_decomposed": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 1
+  },
+  "periodic": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 1
+  },
+  "empty": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 0
+  },
+  "ws_only": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 0
+  },
+  "tanween": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 1
+  },
+  "emoji": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 1
+  },
+  "zero_width": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 1
+  },
+  "line_sep": {
+   "n": 1,
+   "py_js": 0,
+   "py_nawapy": 0,
+   "py_nawajs": 0,
+   "found": 1
+  }
+ }
+}

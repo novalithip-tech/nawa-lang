@@ -1,0 +1,13 @@
+{
+  "name": "nawa-lang",
+  "version": "0.2.1",
+  "description": "Second, independent executor (ribosome) of the Nawa language, written from RIBOSOME_SPEC.md.",
+  "license": "Apache-2.0",
+  "author": "I. A. E. Hani",
+  "homepage": "https://platform.ethtopology.com/nawa",
+  "repository": {"type": "git", "url": "git+https://github.com/novalithip-tech/nawa-lang.git"},
+  "type": "module",
+  "bin": {"nawa-run-js": "bin/nawa-run-js.mjs"},
+  "files": ["bin/", "nawa/ribosome_port.mjs", "nawa/RIBOSOME_SPEC.md", "LICENSE", "NOTICE", "README.md"],
+  "engines": {"node": ">=20"}
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Nawa, ISNAD bridge and survival tools: a research prototype (v0.2.1)",
+  "upload_type": "software",
+  "description": "A small language for the data and command core of applications, designed for AI authors, with a checker, two independent executors, a bridge that re-implements two rules of the ISNAD verifier, language-neutral tools, and the full evidence including negative results.",
+  "creators": [
+    {
+      "name": "Hani, I. A. E.",
+      "orcid": "0009-0000-0607-2089",
+      "affiliation": "Novalith Holdings OÜ"
+    }
+  ],
+  "keywords": [
+    "programming languages",
+    "AI code generation",
+    "schema migration",
+    "bidirectional lenses",
+    "software longevity",
+    "verification"
+  ],
+  "version": "0.2.1",
+  "notes": "Code, experiments and text were produced with Claude (Anthropic) models as research assistant under the author's direction.",
+  "license": "apache-2.0",
+  "related_identifiers": []
+}

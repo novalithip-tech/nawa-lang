@@ -1,0 +1,20 @@
+# Nawa
+
+> Nawa is a small, total and pure language for the data and command core of an application, written for AI authors.
+> A program states its data, its commands, its examples and scenarios, and a "lens" for every data migration; the
+> checker refuses a program whose examples, branch coverage or migration laws fail. Two independent executors (Python
+> and JavaScript) must give the same bytes. Research prototype; read the negative results before using it.
+
+## How an AI author writes and checks a Nawa program
+- The language, with every rule the checker applies: nawa/REFERENCE.md (also https://platform.ethtopology.com/nawa/REFERENCE.txt)
+- Worked examples: nawa/examples/contacts.nawa, kitchen.nawa, genelab.nawa, chain.nawa
+- Check: `nawa-check program.nawa --today YYYY-MM-DD --pin --out program.genome.json` (or `python3 nawa/nawa.py check ...`)
+- Run: `echo '{"cmd":"export","args":{}}' | nawa-run program.genome.json` (Python) or `nawa-run-js program.genome.json` (Node)
+- Executor contract: nawa/RIBOSOME_SPEC.md
+
+## Results and limits
+- RESULTS.md: positive and negative results, with sources in evidence/
+- isnad/: the ISNAD verifier 0.7 (Python and JavaScript), which isnad_bridge/ rewrites two rules of
+
+## Rights
+- Apache-2.0; keep NOTICE. Author: I. A. E. Hani, Novalith Holdings OU. Cite as in CITATION.cff.

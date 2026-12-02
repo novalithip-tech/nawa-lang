@@ -1,0 +1,120 @@
+genome isnad_quote
+
+# Rule M0.3 of isnad-rules/0.7 (quote_span in kernel/isnad_verify.py), written in Nawa.
+# v0.2: NFC comes from the builtin nfc() (the host's Unicode tables; the kernel pins only its word table).
+# Known gap: Nawa lowers ASCII only; the kernel uses Python str.lower().
+
+type R
+  a: Int
+  b: Int
+end
+
+type Acc
+  cur: Str
+  out: List[Str]
+end
+
+type Pos
+  at: Int
+  list: List[Int]
+end
+
+fn in_ranges(c: Int, rs: List[R]) -> Bool
+  return any r in rs where c >= r.a and c <= r.b
+  example in_ranges(5, [R{a: 1, b: 9}]) == true
+  example in_ranges(10, [R{a: 1, b: 9}]) == false
+  example in_ranges(9, [R{a: 1, b: 9}]) == true
+end
+
+# True when the one-character string ch is a word character; false for "".
+fn is_word(ch: Str, rs: List[R]) -> Bool
+  return any c in codes(ch) where in_ranges(c, rs)
+  example is_word("a", [R{a: 97, b: 122}]) == true
+  example is_word(" ", [R{a: 97, b: 122}]) == false
+  example is_word("", [R{a: 97, b: 122}]) == false
+end
+
+fn norm(t: Str, ws: List[Str]) -> Str
+  let t1 = (fold s = nfc(t) for w in ws do join(split(s, w), " "))
+  return join(for p in split(t1, " ") where len(p) > 0 yield p, " ")
+  example norm("  a \u{A0}\u{2003} b  ", [" ", "\u{A0}", "\u{2003}"]) == "a b"
+  example norm("", [" "]) == ""
+  example norm("cafe\u{301}", [" "]) == "caf\u{E9}"
+end
+
+fn words(q: Str, rs: List[R]) -> List[Str]
+  let st = (fold acc = Acc{cur: "", out: []} for ch in chars(q) do (
+    if is_word(ch, rs)
+      then acc with {cur: acc.cur ++ ch}
+      else (if len(acc.cur) > 0 then Acc{cur: "", out: append(acc.out, acc.cur)} else acc)))
+  return (if len(st.cur) > 0 then append(st.out, st.cur) else st.out)
+  example words("ab, c", [R{a: 97, b: 122}]) == ["ab", "c"]
+  example words(",a,", [R{a: 97, b: 122}]) == ["a"]
+end
+
+fn is_stop(w: Str, stop: List[Str]) -> Bool
+  let lw = ascii_lower(w)
+  return contains(stop, lw) or (len(lw) > 2 and contains("وفبلك", slice(lw, 0, 1)) and contains(stop, slice(lw, 1, len(lw))))
+  example is_stop("The", ["the"]) == true
+  example is_stop("وفي", ["في"]) == true
+  example is_stop("كتاب", ["في"]) == false
+  example is_stop("ول", ["ل"]) == false
+end
+
+fn has_content(q: Str, rs: List[R], stop: List[Str]) -> Bool
+  return any w in words(q, rs) where len(w) >= 2 and not is_stop(w, stop)
+  example has_content("the a", [R{a: 97, b: 122}], ["the"]) == false
+  example has_content("the book", [R{a: 97, b: 122}], ["the"]) == true
+end
+
+# Every start position of q in t, overlapping ones included, ascending.
+# Non-overlapping starts come from split; an overlapping start lies less than len(q) after one of them.
+fn starts(q: Str, t: Str) -> List[Int]
+  let pieces = split(t, q)
+  let st = (fold p = Pos{at: 0, list: []} for piece in take(pieces, len(pieces) - 1) do
+    Pos{at: p.at + len(piece) + len(q), list: append(p.list, p.at + len(piece))})
+  let ks = (fold acc = [] for ch in drop(chars(q), 1) do append(acc, len(acc) + 1))
+  let extra = (fold acc = [] for s in st.list do (acc ++ (for k in ks where starts_with(slice(t, s + k, len(t)), q) yield s + k)))
+  return sort(st.list ++ extra)
+  example starts("ab", "xabyab") == [1, 4]
+  example starts("aa", "aaaa") == [0, 1, 2]
+  example starts("q", "xyz") == []
+end
+
+fn quote_span(quote: Str, text: Str, rs: List[R], stop: List[Str], ws: List[Str]) -> Int?
+  let q = norm(quote, ws)
+  let t = norm(text, ws)
+  let qa = is_word(slice(q, 0, 1), rs)
+  let qz = is_word(slice(q, len(q) - 1, len(q)), rs)
+  return (if len(q) == 0 or not has_content(q, rs, stop)
+    then none
+    else (find s in starts(q, t) where
+      (s == 0 or not qa or not is_word(slice(t, s - 1, s), rs)) and
+      (s + len(q) == len(t) or not qz or not is_word(slice(t, s + len(q), s + len(q) + 1), rs))))
+  example quote_span("book", "a book.", [R{a: 97, b: 122}], ["a"], [" "]) == 2
+  example quote_span("boo", "a book", [R{a: 97, b: 122}], ["a"], [" "]) == none
+  example quote_span("a", "a book", [R{a: 97, b: 122}], ["a"], [" "]) == none
+  example quote_span("  ", "a book", [R{a: 97, b: 122}], ["a"], [" "]) == none
+  example quote_span("book", "book", [R{a: 97, b: 122}], ["a"], [" "]) == 0
+  example quote_span("ok", "book ok", [R{a: 97, b: 122}], ["a"], [" "]) == 5
+  example quote_span("ok!", "ok!x", [R{a: 97, b: 122}], ["a"], [" "]) == 0
+  example quote_span("!ok", "x!ok", [R{a: 97, b: 122}], ["a"], [" "]) == 1
+  example quote_span("ok", "ok", [R{a: 97, b: 122}], ["a"], [" "]) == 0
+end
+
+state
+  truth rs: List[R] = [
+    @RANGES@]
+  truth stop: List[Str] = [@STOPS@]
+  truth ws: List[Str] = [@WS@]
+end
+
+command span(quote: Str, text: Str) -> Int?
+  ok quote_span(quote, text, rs, stop, ws)
+end
+
+scenario "real shape"
+  span("كبير جداً", "في شئ كبير جداً لم") => ok 6
+  span("كبير جد", "في شئ كبير جداً لم") => ok none
+  span("في", "في شئ") => ok none
+end

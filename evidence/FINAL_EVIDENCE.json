@@ -1,0 +1,521 @@
+{
+ "started": "2026-12-01 22:58:55",
+ "contacts": {
+  "ok": true,
+  "stats": {
+   "examples": 15,
+   "scenario_steps": 15,
+   "branches": {
+    "required_sides": 26,
+    "covered_sides": 26
+   },
+   "law_cases": 39,
+   "lens": {
+    "Contact 1->2": {
+     "old_records": 1418,
+     "new_records": 2248,
+     "quarantine_on_upgrade": 14,
+     "skipped": 0
+    }
+   },
+   "sequences": {
+    "count": 150,
+    "commands": 1419,
+    "aged": 50,
+    "aged_loaded": 143,
+    "aged_quarantined": 19,
+    "derived_checks": 1419,
+    "snapshot_roundtrips": 150,
+    "rejected_inputs": 51,
+    "small_world": 50,
+    "gene_calls_compared": 508
+   },
+   "expires": [
+    {
+     "id": "signing_key",
+     "date": "2028-01-10",
+     "days_left": 405
+    }
+   ]
+  },
+  "pin": {
+   "variants": 19,
+   "noticed": 19
+  },
+  "unpinned": 0
+ },
+ "contacts_before_pin": {
+  "ok": true,
+  "pin_variants": 19,
+  "pin_noticed": 14,
+  "unpinned": [
+   "schema Contact check 1: check `len(full_name) >= 1` removed",
+   "schema Contact check 1: `len(full_name) >= 1` changed to `len(full_name) > 1`",
+   "command export: sort key `c.user ?: \"\"` dropped",
+   "command export: sort key `c.domain ?: \"\"` dropped",
+   "command find_domain: result list reversed"
+  ]
+ },
+ "mutation_final_checker_original_program": "rejected 38 of 44; survived 6: ['A1', 'A5', 'C3', 'E4', 'H1', 'H2']",
+ "mutation_final_checker_after_pin": "rejected 42 of 44; survived 2: ['C3', 'H2']",
+ "mutation_after_pin_detail": {
+  "A1": "rejected: E-SCENARIO",
+  "A2": "rejected: E-SCENARIO,E-LENS-ROUNDTRIP-NEW",
+  "A3": "rejected: E-LENS-ROUNDTRIP-NEW",
+  "A4": "rejected: E-LENS-ROUNDTRIP-NEW",
+  "A5": "rejected: E-SCENARIO",
+  "B1": "rejected: E-EXAMPLE,E-LENS-ROUNDTRIP-OLD,E-LENS-ROUNDTRIP-NEW",
+  "B2": "rejected: E-EXAMPLE,E-LENS-ROUNDTRIP-OLD,E-LENS-ROUNDTRIP-NEW",
+  "B3": "rejected: E-LENS-ROUNDTRIP-OLD",
+  "B4": "rejected: E-LENS-ROUNDTRIP-NEW",
+  "B5": "rejected: E-LENS-INVALID",
+  "B6": "rejected: E-FORGETS-UNNEEDED",
+  "B7": "rejected: E-LENS-CHAIN",
+  "C1": "rejected: E-LENS-ROUNDTRIP-OLD,E-LENS-ROUNDTRIP-NEW",
+  "C2": "rejected: E-LENS-ROUNDTRIP-OLD,E-LENS-ROUNDTRIP-NEW",
+  "C3": "SURVIVED",
+  "D1": "rejected: E-ALLELE,E-COVERAGE,E-DERIVED",
+  "D2": "rejected: E-ALLELE,E-COVERAGE",
+  "D3": "rejected: E-ALLELE",
+  "E1": "rejected: E-ALLELE",
+  "E2": "rejected: E-ALLELE,E-COVERAGE",
+  "E3": "rejected: E-GENE,E-NAME",
+  "E4": "rejected: E-SCENARIO",
+  "F1": "rejected: E-EXAMPLE,E-ALLELE,E-LAW",
+  "F2": "rejected: E-ALLELE,E-LAW",
+  "F3": "rejected: E-LAW,E-ALLELE",
+  "F4": "rejected: E-EXAMPLE,E-LAW",
+  "G1": "rejected: E-EXAMPLE-MISSING",
+  "G2": "rejected: E-COVERAGE",
+  "G3": "rejected: E-SCENARIO-MISSING",
+  "G4": "rejected: E-SCENARIO,E-COVERAGE",
+  "G5": "rejected: E-TYPE",
+  "G6": "rejected: E-NAME",
+  "G7": "rejected: E-NAME",
+  "G8": "rejected: E-TYPE,E-NAME",
+  "G9": "rejected: E-SHADOW",
+  "G10": "rejected: E-NESTED-OPT,E-NAME,E-LENS-CHAIN",
+  "G11": "rejected: E-EXPIRED",
+  "G12": "rejected: E-EXPIRES-SOON",
+  "H1": "rejected: E-SCENARIO",
+  "H2": "SURVIVED",
+  "H3": "rejected: E-SCENARIO,E-COVERAGE",
+  "H4": "rejected: E-COVERAGE",
+  "H5": "rejected: E-SCENARIO",
+  "G13": "rejected: E-SEALED,E-TYPE,E-LENS-CHAIN"
+ },
+ "mutation_sealed_baseline_ok": true,
+ "unsorted_allele_detected_seeds": "99 of 100",
+ "correct_program_accepted_seeds": "100 of 100",
+ "authors": {
+  "nawa_author1": {
+   "attempt_files": 1,
+   "first_attempt_ok_on_their_build": true,
+   "final_checker_ok": true,
+   "pin": "18 of 18 noticed",
+   "lines": 143,
+   "python_ribosome": {
+    "judge": "47 of 47",
+    "lost_in_roundtrip": 0,
+    "hostile_input": "36 of 36",
+    "hostile_failed": []
+   },
+   "js_ribosome": {
+    "judge": "47 of 47",
+    "lost_in_roundtrip": 0,
+    "hostile_input": "36 of 36",
+    "hostile_failed": []
+   }
+  },
+  "nawa_author2": {
+   "attempt_files": 1,
+   "first_attempt_ok_on_their_build": true,
+   "final_checker_ok": true,
+   "pin": "17 of 18 noticed",
+   "lines": 99,
+   "python_ribosome": {
+    "judge": "47 of 47",
+    "lost_in_roundtrip": 0,
+    "hostile_input": "36 of 36",
+    "hostile_failed": []
+   },
+   "js_ribosome": {
+    "judge": "47 of 47",
+    "lost_in_roundtrip": 0,
+    "hostile_input": "36 of 36",
+    "hostile_failed": []
+   }
+  },
+  "nawa_author3": {
+   "attempt_files": 1,
+   "first_attempt_ok_on_their_build": true,
+   "final_checker_ok": true,
+   "pin": "18 of 18 noticed",
+   "lines": 100,
+   "python_ribosome": {
+    "judge": "47 of 47",
+    "lost_in_roundtrip": 0,
+    "hostile_input": "36 of 36",
+    "hostile_failed": []
+   },
+   "js_ribosome": {
+    "judge": "47 of 47",
+    "lost_in_roundtrip": 0,
+    "hostile_input": "36 of 36",
+    "hostile_failed": []
+   }
+  },
+  "python_b1": {
+   "judge": "47 of 47",
+   "lost_in_roundtrip": 0,
+   "hostile_input": "36 of 36",
+   "hostile_failed": [],
+   "lines": 377
+  },
+  "python_b2": {
+   "judge": "47 of 47",
+   "lost_in_roundtrip": 0,
+   "hostile_input": "36 of 36",
+   "hostile_failed": [],
+   "lines": 498
+  },
+  "python_b3": {
+   "judge": "47 of 47",
+   "lost_in_roundtrip": 0,
+   "hostile_input": "36 of 36",
+   "hostile_failed": [],
+   "lines": 414
+  }
+ },
+ "agent_costs": {
+  "agents": {
+   "nawa_author1": {
+    "tokens": 135137,
+    "tool_uses": 8,
+    "ms": 651528,
+    "lines": 143
+   },
+   "nawa_author2": {
+    "tokens": 129703,
+    "tool_uses": 8,
+    "ms": 610588,
+    "lines": 99
+   },
+   "nawa_author3": {
+    "tokens": 130186,
+    "tool_uses": 7,
+    "ms": 612402,
+    "lines": 100
+   },
+   "python_b1": {
+    "tokens": 256135,
+    "tool_uses": 42,
+    "ms": 2193521,
+    "lines": 377
+   },
+   "python_b2": {
+    "tokens": 261326,
+    "tool_uses": 43,
+    "ms": 2083018,
+    "lines": 498
+   },
+   "python_b3": {
+    "tokens": 210883,
+    "tool_uses": 19,
+    "ms": 1597983,
+    "lines": 414
+   },
+   "d2_go": {
+    "tokens": 267822,
+    "tool_uses": 40,
+    "ms": 1937424,
+    "lines": 1401
+   },
+   "js_port": {
+    "tokens": 473002,
+    "tool_uses": 77,
+    "ms": 2758814,
+    "lines": 1728
+   },
+   "reviewer": {
+    "tokens": 296421,
+    "tool_uses": 58,
+    "ms": 1817506,
+    "lines": 0
+   }
+  },
+  "total_tokens_seven_agents": 1391192,
+  "mean_tokens": {
+   "nawa": 131675.3,
+   "python": 242781.3,
+   "nawa_over_python": 0.542
+  },
+  "mean_tool_uses": {
+   "nawa": 7.7,
+   "python": 34.7,
+   "nawa_over_python": 0.221
+  },
+  "mean_ms": {
+   "nawa": 624839.3,
+   "python": 1958174.0,
+   "nawa_over_python": 0.319
+  },
+  "mean_lines": {
+   "nawa": 114.0,
+   "python": 429.7,
+   "nawa_over_python": 0.265
+  },
+  "total_tokens_nine_agents": 2160615
+ },
+ "d2_go": {
+  "behaviour": "4/4 pass",
+  "aged": {
+   "quarantined_v1": "24 (expected 24)",
+   "from_v1": "pass",
+   "quarantined_v2": "0 (expected 0)",
+   "from_v2": "pass"
+  },
+  "fuzz": {
+   "sequences": 300,
+   "diverging": 0,
+   "first_divergence": null
+  },
+  "lines": 1401
+ },
+ "d2_probe": "cases: 18 diverging: 10 process deaths per implementation: {'python': 5, 'js': 2, 'go': 0}",
+ "conformance_v0_suites": {
+  "suites": 30,
+  "input_lines": 10720
+ },
+ "conformance_v01_suites": {
+  "suites": 66,
+  "input_lines": 14685
+ },
+ "conformance": {
+  "port_as_delivered_on_v0_suites": {
+   "suites_passed": 30,
+   "suites_failed": 0,
+   "failed": {}
+  },
+  "port_as_delivered_on_v01_suites": {
+   "suites_passed": 56,
+   "suites_failed": 10,
+   "failed": {
+    "conf_v01_101": [
+     "FAIL genelab_drift2 at output line 29 (got 113 lines, expected 113)",
+     "FAIL kitchen at output line 959 (got 1093 lines, expected 1093)"
+    ],
+    "conf_v01_202": [
+     "FAIL genelab_drift2 at output line 29 (got 113 lines, expected 113)",
+     "FAIL kitchen at output line 959 (got 1093 lines, expected 1093)"
+    ],
+    "conf_v01_303": [
+     "FAIL genelab_drift2 at output line 29 (got 113 lines, expected 113)",
+     "FAIL kitchen at output line 959 (got 1093 lines, expected 1093)"
+    ],
+    "conf_v01_404": [
+     "FAIL genelab_drift2 at output line 29 (got 113 lines, expected 113)",
+     "FAIL kitchen at output line 959 (got 1093 lines, expected 1093)"
+    ],
+    "conf_v01_505": [
+     "FAIL genelab_drift2 at output line 29 (got 113 lines, expected 113)",
+     "FAIL kitchen at output line 959 (got 1093 lines, expected 1093)"
+    ]
+   }
+  },
+  "python_reference_on_v01_suites": {
+   "suites_passed": 66,
+   "suites_failed": 0,
+   "failed": {}
+  },
+  "port_with_v01_rules_on_v01_suites": {
+   "suites_passed": 66,
+   "suites_failed": 0,
+   "failed": {}
+  }
+ },
+ "js_port_lines_as_delivered": 1728,
+ "js_port_runs_log": [
+  "18:46:20 pass=5 fail=0",
+  "18:57:50 pass=5 fail=0",
+  "19:06:42 pass=5 fail=0",
+  "19:10:05 pass=5 fail=0",
+  "19:15:48 pass=5 fail=0"
+ ],
+ "port_probe": "cases: 32 diverging: 0",
+ "genelab_probe": "configurations: 6 with differences: 0",
+ "chain_program": {
+  "ok": true,
+  "lens": {
+   "Task 1->2": {
+    "old_records": 116,
+    "new_records": 114,
+    "quarantine_on_upgrade": 2,
+    "skipped": 0
+   },
+   "Task 2->3": {
+    "old_records": 114,
+    "new_records": 246,
+    "quarantine_on_upgrade": 0,
+    "skipped": 0
+   }
+  },
+  "pin": "17 of 17 noticed"
+ },
+ "drift_demo": {
+  "normal platform": {
+   "find": [
+    "U+FF01",
+    "U+1F600"
+   ],
+   "export": [
+    "U+FF01",
+    "U+1F600"
+   ],
+   "find_again": [
+    "U+FF01",
+    "U+1F600"
+   ],
+   "status": {
+    "events": [],
+    "expires": [
+     {
+      "date": "2028-01-10",
+      "days": 405,
+      "id": "signing_key"
+     }
+    ],
+    "expression": {
+     "names_in_domain": "indexed"
+    },
+    "genome": "contacts",
+    "hash": "d756278d6d36266fca840f124282c739f9d636f30c275100641d7c5eb7881162",
+    "next_expiry_days": 405,
+    "quarantined": 0,
+    "schemas": {
+     "Contact": 2
+    }
+   }
+  },
+  "drifted platform, gene guarded": {
+   "find": [
+    "U+FF01",
+    "U+1F600"
+   ],
+   "export": [
+    "U+1F600",
+    "U+FF01"
+   ],
+   "find_again": [
+    "U+FF01",
+    "U+1F600"
+   ],
+   "status": {
+    "events": [
+     {
+      "call": 1,
+      "from": "indexed",
+      "gene": "names_in_domain",
+      "kind": "allele_switch",
+      "reason": "mismatch",
+      "to": "scan"
+     }
+    ],
+    "expires": [
+     {
+      "date": "2028-01-10",
+      "days": 405,
+      "id": "signing_key"
+     }
+    ],
+    "expression": {
+     "names_in_domain": "scan"
+    },
+    "genome": "contacts",
+    "hash": "d756278d6d36266fca840f124282c739f9d636f30c275100641d7c5eb7881162",
+    "next_expiry_days": 405,
+    "quarantined": 0,
+    "schemas": {
+     "Contact": 2
+    }
+   }
+  },
+  "drifted platform, shadow off": {
+   "find": [
+    "U+1F600",
+    "U+FF01"
+   ],
+   "export": [
+    "U+1F600",
+    "U+FF01"
+   ],
+   "find_again": [
+    "U+1F600",
+    "U+FF01"
+   ],
+   "status": {
+    "events": [],
+    "expires": [
+     {
+      "date": "2028-01-10",
+      "days": 405,
+      "id": "signing_key"
+     }
+    ],
+    "expression": {
+     "names_in_domain": "indexed"
+    },
+    "genome": "contacts",
+    "hash": "d756278d6d36266fca840f124282c739f9d636f30c275100641d7c5eb7881162",
+    "next_expiry_days": 405,
+    "quarantined": 0,
+    "schemas": {
+     "Contact": 2
+    }
+   }
+  }
+ },
+ "store_demo": {
+  "1 one run, three adds": [
+   1,
+   2,
+   3
+  ],
+  "2 newest slot (a.json) damaged, then restart": {
+   "export": [
+    "A",
+    "B"
+   ],
+   "exit": 0,
+   "boot": "{\"boot\":{\"discarded\":[\"a\"],\"load\":{\"loaded\":2,\"quarantined\":0,\"restored\":0},\"seq\":2,\"slot\":\"b\"}}",
+   "files": [
+    "a.damaged.1",
+    "a.json",
+    "b.json"
+   ]
+  },
+  "3 both slots damaged, then restart": {
+   "export": [],
+   "add": 1,
+   "exit": 0,
+   "boot": "{\"boot\":{\"discarded\":[\"a\",\"b\"],\"seq\":0,\"slot\":null}}",
+   "files": [
+    "a.damaged.1",
+    "a.damaged.2",
+    "a.json",
+    "b.damaged.1",
+    "b.json"
+   ]
+  }
+ },
+ "sizes": {
+  "nawa.py": 2182,
+  "ribosome.py": 814,
+  "REFERENCE.md": 346,
+  "RIBOSOME_SPEC.md": 287,
+  "contacts.nawa": 164,
+  "kitchen.nawa": 234
+ },
+ "builtins": 43,
+ "finished": "2026-12-01 23:01:13"
+}

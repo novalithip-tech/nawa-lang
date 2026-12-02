@@ -1,0 +1,99 @@
+genome reading_list
+
+# Version 1 has shipped and never changes. Its tags are one comma-separated text.
+schema Book 1
+  title: Str
+  tags: Str
+end
+
+# Version 2 keeps the tags as a list and adds an optional rating.
+schema Book 2
+  title: Str
+  tags: List[Str]
+  rating: Int?
+  check len(title) >= 1                                          # R1
+  check (rating ?: 1) >= 1 and (rating ?: 1) <= 5                # R2
+  check (all one_tag in tags where not contains(one_tag, ","))   # R4: version 1 would split such a tag
+  check tags != [""]                                             # R4: version 1 would read it back as no tags
+end
+
+lens Book 1 -> 2
+  why "version 2 stores the tags as a list instead of one comma-separated text and adds an optional rating"
+  up(o)
+    return Book@2{title: o.title, tags: (for part in split(o.tags, ",") where o.tags != "" yield part), rating: none}
+  down(n)
+    return Book@1{title: n.title, tags: join(n.tags, ",")}
+  down forgets rating
+  on_invalid quarantine
+  example up(Book@1{title: "Dune", tags: "scifi,classic"}) == Book@2{title: "Dune", tags: ["scifi", "classic"], rating: none}
+  example up(Book@1{title: "Atlas", tags: ""}) == Book@2{title: "Atlas", tags: [], rating: none}
+  example up(Book@1{title: "Edge", tags: "a,"}) == Book@2{title: "Edge", tags: ["a", ""], rating: none}
+  example up(Book@1{title: "Gaps", tags: ","}) == Book@2{title: "Gaps", tags: ["", ""], rating: none}
+  example down(Book@2{title: "Dune", tags: ["scifi", "classic"], rating: 5}) == Book@1{title: "Dune", tags: "scifi,classic"}
+  example down(Book@2{title: "Atlas", tags: [], rating: none}) == Book@1{title: "Atlas", tags: ""}
+  example down(Book@2{title: "Edge", tags: ["a", ""], rating: 1}) == Book@1{title: "Edge", tags: "a,"}
+end
+
+state
+  truth books: List[Book] = []
+end
+
+command add(book: Book) -> Int
+  set books = append(books, book)
+  ok len(books)
+end
+
+command list_titles() -> List[Str]
+  ok sort(for b in books yield b.title)
+end
+
+command tagged(tag: Str) -> List[Str]
+  ok sort(for b in books where contains(b.tags, tag) yield b.title)
+end
+
+command export_v1() -> List[Book@1]
+  ok (for b in books yield migrate_down(b, 1))
+end
+
+command export_v2() -> List[Book]
+  ok books
+end
+
+scenario "add then list then find by tag then export both shapes"
+  add(Book{title: "Dune", tags: ["scifi", "classic"], rating: 5}) => ok 1
+  add(Book{title: "Atlas", tags: [], rating: none}) => ok 2
+  add(Book{title: "Cosmos", tags: ["science", "classic"], rating: 1}) => ok 3
+  add(Book{title: "Babel", tags: ["classics"], rating: 3}) => ok 4
+  list_titles() => ok ["Atlas", "Babel", "Cosmos", "Dune"]
+  tagged("classic") => ok ["Cosmos", "Dune"]
+  tagged("scifi") => ok ["Dune"]
+  export_v1() => ok [Book@1{title: "Dune", tags: "scifi,classic"}, Book@1{title: "Atlas", tags: ""}, Book@1{title: "Cosmos", tags: "science,classic"}, Book@1{title: "Babel", tags: "classics"}]
+  export_v2() => ok [Book{title: "Dune", tags: ["scifi", "classic"], rating: 5}, Book{title: "Atlas", tags: [], rating: none}, Book{title: "Cosmos", tags: ["science", "classic"], rating: 1}, Book{title: "Babel", tags: ["classics"], rating: 3}]
+end
+
+scenario "books that cannot survive a rollback are refused at the door"
+  add(Book{title: "", tags: [], rating: none}) => err invalid_input
+  add(Book{title: "Zero", tags: [], rating: 0}) => err invalid_input
+  add(Book{title: "Six", tags: [], rating: 6}) => err invalid_input
+  add(Book{title: "Comma", tags: ["a,b"], rating: none}) => err invalid_input
+  add(Book{title: "Blank", tags: [""], rating: none}) => err invalid_input
+  add(Book{title: "Edge", tags: ["a", ""], rating: 5}) => ok 1
+  add(Book{title: "Edge", tags: [], rating: none}) => ok 2
+  list_titles() => ok ["Edge", "Edge"]
+  tagged("") => ok ["Edge"]
+  export_v1() => ok [Book@1{title: "Edge", tags: "a,"}, Book@1{title: "Edge", tags: ""}]
+  export_v2() => ok [Book{title: "Edge", tags: ["a", ""], rating: 5}, Book{title: "Edge", tags: [], rating: none}]
+end
+
+scenario "titles and tags in any language sort by code point"
+  add(Book{title: "\u{1F600} smile", tags: ["fun"], rating: none}) => ok 1
+  add(Book{title: "\u{FF5E}wave", tags: ["fun", "📚"], rating: 3}) => ok 2
+  add(Book{title: "كتاب", tags: ["تاريخ", "سفر"], rating: 4}) => ok 3
+  add(Book{title: "Zebra", tags: [], rating: 2}) => ok 4
+  add(Book{title: "apple", tags: ["fun"], rating: none}) => ok 5
+  list_titles() => ok ["Zebra", "apple", "كتاب", "\u{FF5E}wave", "\u{1F600} smile"]
+  tagged("fun") => ok ["apple", "\u{FF5E}wave", "\u{1F600} smile"]
+  tagged("سفر") => ok ["كتاب"]
+  tagged("📚") => ok ["\u{FF5E}wave"]
+  export_v1() => ok [Book@1{title: "\u{1F600} smile", tags: "fun"}, Book@1{title: "\u{FF5E}wave", tags: "fun,📚"}, Book@1{title: "كتاب", tags: "تاريخ,سفر"}, Book@1{title: "Zebra", tags: ""}, Book@1{title: "apple", tags: "fun"}]
+end

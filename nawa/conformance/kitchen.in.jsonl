@@ -1,0 +1,1098 @@
+{"cmd": "str_info", "args": {"s": ""}}
+{"cmd": "str_info", "args": {"s": "a"}}
+{"cmd": "str_info", "args": {"s": "dflt"}}
+{"cmd": "str_info", "args": {"s": "adflt"}}
+{"cmd": "str_info", "args": {"s": "dfltb"}}
+{"cmd": "str_info", "args": {"s": "adfltb"}}
+{"cmd": "str_info", "args": {"s": "dfltdflt"}}
+{"cmd": "str_info", "args": {"s": "adfltbdfltc"}}
+{"cmd": "str_info", "args": {"s": "both"}}
+{"cmd": "str_info", "args": {"s": "aboth"}}
+{"cmd": "str_info", "args": {"s": "bothb"}}
+{"cmd": "str_info", "args": {"s": "abothb"}}
+{"cmd": "str_info", "args": {"s": "!!"}}
+{"cmd": "str_info", "args": {"s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"cmd": "str_info", "args": {"s": "a]b]c"}}
+{"cmd": "str_info", "args": {"s": "A"}}
+{"cmd": "str_info", "args": {"s": "dfltdflt"}}
+{"cmd": "str_info", "args": {"s": "é"}}
+{"cmd": "str_info", "args": {"s": "ab"}}
+{"cmd": "str_info", "args": {"s": "aab"}}
+{"cmd": "str_info", "args": {"s": "[b"}}
+{"cmd": "str_info", "args": {"s": "😀"}}
+{"cmd": "str_info", "args": {"s": "ab"}}
+{"cmd": "str_info", "args": {"s": "]b"}}
+{"cmd": "str_info", "args": {"s": "=="}}
+{"cmd": "str_info", "args": {"s": "aboth"}}
+{"cmd": "str_info", "args": {"s": "abb"}}
+{"cmd": "str_info", "args": {"s": "!!"}}
+{"cmd": "str_info", "args": {"s": "!"}}
+{"cmd": "str_info", "args": {"s": "abothb"}}
+{"cmd": "str_info", "args": {"s": "=="}}
+{"cmd": "str_info", "args": {"s": "a b"}}
+{"cmd": "str_info", "args": {"s": "x"}}
+{"cmd": "str_info", "args": {"s": "!!"}}
+{"cmd": "str_info", "args": {"s": "z"}}
+{"cmd": "str_info", "args": {"s": "a]"}}
+{"cmd": "str_info", "args": {"s": "b"}}
+{"cmd": "str_info", "args": {"s": "axbxc"}}
+{"cmd": "str_info", "args": {"s": "=b"}}
+{"cmd": "str_info", "args": {"s": "aa"}}
+{"cmd": "str2", "args": {"a": "", "b": ""}}
+{"cmd": "str2", "args": {"a": "a", "b": "a"}}
+{"cmd": "str2", "args": {"a": "dflt", "b": "dflt"}}
+{"cmd": "str2", "args": {"a": "adflt", "b": "adflt"}}
+{"cmd": "str2", "args": {"a": "dfltb", "b": "dfltb"}}
+{"cmd": "str2", "args": {"a": "adfltb", "b": "adfltb"}}
+{"cmd": "str2", "args": {"a": "dfltdflt", "b": "dfltdflt"}}
+{"cmd": "str2", "args": {"a": "adfltbdfltc", "b": "adfltbdfltc"}}
+{"cmd": "str2", "args": {"a": "both", "b": "both"}}
+{"cmd": "str2", "args": {"a": "aboth", "b": "aboth"}}
+{"cmd": "str2", "args": {"a": "bothb", "b": "bothb"}}
+{"cmd": "str2", "args": {"a": "abothb", "b": "abothb"}}
+{"cmd": "str2", "args": {"a": "both", "b": "a=b"}}
+{"cmd": "str2", "args": {"a": "A", "b": "[["}}
+{"cmd": "str2", "args": {"a": "ab", "b": "s"}}
+{"cmd": "str2", "args": {"a": "]b", "b": "["}}
+{"cmd": "str2", "args": {"a": "xx", "b": "xb"}}
+{"cmd": "str2", "args": {"a": "aabac", "b": "=b"}}
+{"cmd": "str2", "args": {"a": "aboth", "b": "axbxc"}}
+{"cmd": "str2", "args": {"a": "a=", "b": ""}}
+{"cmd": "str2", "args": {"a": "A", "b": "ab"}}
+{"cmd": "str2", "args": {"a": "a b", "b": "bothboth"}}
+{"cmd": "str2", "args": {"a": "]]", "b": "dflt"}}
+{"cmd": "str2", "args": {"a": "ax", "b": "x"}}
+{"cmd": "str2", "args": {"a": "a", "b": "abbbc"}}
+{"cmd": "str2", "args": {"a": "asbsc", "b": "dfltb"}}
+{"cmd": "str2", "args": {"a": "a=b", "b": "a!b"}}
+{"cmd": "str2", "args": {"a": "a[", "b": "both"}}
+{"cmd": "str2", "args": {"a": "asbsc", "b": "axbxc"}}
+{"cmd": "str2", "args": {"a": "x", "b": "z"}}
+{"cmd": "str2", "args": {"a": "a!", "b": "！"}}
+{"cmd": "str2", "args": {"a": "0", "b": "a[b[c"}}
+{"cmd": "str2", "args": {"a": "a!b", "b": "-1"}}
+{"cmd": "str2", "args": {"a": "", "b": "bothb"}}
+{"cmd": "str2", "args": {"a": "both", "b": "dfltb"}}
+{"cmd": "str2", "args": {"a": "]]", "b": "a b"}}
+{"cmd": "str2", "args": {"a": "==", "b": "as"}}
+{"cmd": "str2", "args": {"a": " ", "b": "asb"}}
+{"cmd": "str2", "args": {"a": "!b", "b": "a!b!c"}}
+{"cmd": "str2", "args": {"a": "a=b=c", "b": "asb"}}
+{"cmd": "str_slice", "args": {"i": 0, "j": 0, "s": ""}}
+{"cmd": "str_slice", "args": {"i": 1, "j": 1, "s": "a"}}
+{"cmd": "str_slice", "args": {"i": -1, "j": -1, "s": "dflt"}}
+{"cmd": "str_slice", "args": {"i": 2, "j": 2, "s": "adflt"}}
+{"cmd": "str_slice", "args": {"i": 3, "j": 3, "s": "dfltb"}}
+{"cmd": "str_slice", "args": {"i": 7, "j": 7, "s": "adfltb"}}
+{"cmd": "str_slice", "args": {"i": 10, "j": 10, "s": "dfltdflt"}}
+{"cmd": "str_slice", "args": {"i": -10, "j": -10, "s": "adfltbdfltc"}}
+{"cmd": "str_slice", "args": {"i": 100, "j": 100, "s": "both"}}
+{"cmd": "str_slice", "args": {"i": 2147483648, "j": 2147483648, "s": "aboth"}}
+{"cmd": "str_slice", "args": {"i": -2147483648, "j": -2147483648, "s": "bothb"}}
+{"cmd": "str_slice", "args": {"i": 9223372036854775808, "j": 9223372036854775808, "s": "abothb"}}
+{"cmd": "str_slice", "args": {"i": 3, "j": 2147483648, "s": "bothb"}}
+{"cmd": "str_slice", "args": {"i": 100000000000000000000, "j": -1, "s": "a]b"}}
+{"cmd": "str_slice", "args": {"i": 9223372036854775808, "j": 5, "s": "adfltbdfltc"}}
+{"cmd": "str_slice", "args": {"i": 10, "j": 100, "s": "adfltbdfltc"}}
+{"cmd": "str_slice", "args": {"i": -1, "j": 100, "s": "a]"}}
+{"cmd": "str_slice", "args": {"i": 100, "j": 5, "s": "asbsc"}}
+{"cmd": "str_slice", "args": {"i": 4, "j": 2, "s": "aa"}}
+{"cmd": "str_slice", "args": {"i": -2147483648, "j": -10, "s": "-1"}}
+{"cmd": "str_slice", "args": {"i": 100, "j": 7, "s": "bothboth"}}
+{"cmd": "str_slice", "args": {"i": 0, "j": 100000000000000000000, "s": "a"}}
+{"cmd": "str_slice", "args": {"i": 1, "j": -2147483648, "s": " "}}
+{"cmd": "str_slice", "args": {"i": 100, "j": 6, "s": "b"}}
+{"cmd": "str_slice", "args": {"i": -2147483648, "j": -2147483648, "s": "a!b!c"}}
+{"cmd": "str_slice", "args": {"i": 3, "j": 2147483648, "s": "dflt"}}
+{"cmd": "str_slice", "args": {"i": 9223372036854775808, "j": 100000000000000000000, "s": "]]"}}
+{"cmd": "str_slice", "args": {"i": 1, "j": -10, "s": "axbxc"}}
+{"cmd": "str_slice", "args": {"i": -1, "j": 10, "s": "7"}}
+{"cmd": "str_slice", "args": {"i": 2, "j": 3, "s": "ss"}}
+{"cmd": "str_slice", "args": {"i": 2, "j": 9223372036854775808, "s": "a]b"}}
+{"cmd": "str_slice", "args": {"i": 5, "j": 10, "s": "adflt"}}
+{"cmd": "str_slice", "args": {"i": 10, "j": 3, "s": "x"}}
+{"cmd": "str_slice", "args": {"i": -2147483648, "j": 2147483648, "s": " "}}
+{"cmd": "str_slice", "args": {"i": 100, "j": -10, "s": "[["}}
+{"cmd": "str_slice", "args": {"i": 10, "j": 5, "s": "a=b"}}
+{"cmd": "str_slice", "args": {"i": 1, "j": -10, "s": "[["}}
+{"cmd": "str_slice", "args": {"i": -2147483648, "j": 5, "s": "dfltdflt"}}
+{"cmd": "str_slice", "args": {"i": 1, "j": 100, "s": "=="}}
+{"cmd": "str_slice", "args": {"i": 1, "j": 5, "s": "aa"}}
+{"cmd": "ints", "args": {"a": 0, "b": 0}}
+{"cmd": "ints", "args": {"a": 1, "b": 1}}
+{"cmd": "ints", "args": {"a": -1, "b": -1}}
+{"cmd": "ints", "args": {"a": 2, "b": 2}}
+{"cmd": "ints", "args": {"a": 3, "b": 3}}
+{"cmd": "ints", "args": {"a": 7, "b": 7}}
+{"cmd": "ints", "args": {"a": 10, "b": 10}}
+{"cmd": "ints", "args": {"a": -10, "b": -10}}
+{"cmd": "ints", "args": {"a": 100, "b": 100}}
+{"cmd": "ints", "args": {"a": 2147483648, "b": 2147483648}}
+{"cmd": "ints", "args": {"a": -2147483648, "b": -2147483648}}
+{"cmd": "ints", "args": {"a": 9223372036854775808, "b": 9223372036854775808}}
+{"cmd": "ints", "args": {"a": 1, "b": 0}}
+{"cmd": "ints", "args": {"a": 4, "b": 5}}
+{"cmd": "ints", "args": {"a": 100, "b": 3}}
+{"cmd": "ints", "args": {"a": 6, "b": 1}}
+{"cmd": "ints", "args": {"a": 1, "b": 100}}
+{"cmd": "ints", "args": {"a": 2, "b": -1}}
+{"cmd": "ints", "args": {"a": 5, "b": -2147483648}}
+{"cmd": "ints", "args": {"a": -1, "b": 3}}
+{"cmd": "ints", "args": {"a": 6, "b": 4}}
+{"cmd": "ints", "args": {"a": 2, "b": 100}}
+{"cmd": "ints", "args": {"a": 0, "b": -10}}
+{"cmd": "ints", "args": {"a": 9223372036854775808, "b": 10}}
+{"cmd": "ints", "args": {"a": 2, "b": -10}}
+{"cmd": "ints", "args": {"a": 10, "b": 7}}
+{"cmd": "ints", "args": {"a": 7, "b": 10}}
+{"cmd": "ints", "args": {"a": 5, "b": 3}}
+{"cmd": "ints", "args": {"a": 1, "b": 10}}
+{"cmd": "ints", "args": {"a": -10, "b": 2}}
+{"cmd": "ints", "args": {"a": 0, "b": -2147483648}}
+{"cmd": "ints", "args": {"a": 3, "b": 6}}
+{"cmd": "ints", "args": {"a": 3, "b": 2}}
+{"cmd": "ints", "args": {"a": 2, "b": 1}}
+{"cmd": "ints", "args": {"a": 5, "b": -1}}
+{"cmd": "ints", "args": {"a": 100, "b": 100000000000000000000}}
+{"cmd": "ints", "args": {"a": 3, "b": 1}}
+{"cmd": "ints", "args": {"a": 2, "b": 2147483648}}
+{"cmd": "ints", "args": {"a": 1, "b": 2}}
+{"cmd": "ints", "args": {"a": 2147483648, "b": 2147483648}}
+{"cmd": "lists", "args": {"i": 0, "x": "", "xs": []}}
+{"cmd": "lists", "args": {"i": 1, "x": "a", "xs": [""]}}
+{"cmd": "lists", "args": {"i": -1, "x": "dflt", "xs": ["a"]}}
+{"cmd": "lists", "args": {"i": 2, "x": "adflt", "xs": ["dflt"]}}
+{"cmd": "lists", "args": {"i": 3, "x": "dfltb", "xs": ["adflt"]}}
+{"cmd": "lists", "args": {"i": 7, "x": "adfltb", "xs": ["dfltb"]}}
+{"cmd": "lists", "args": {"i": 10, "x": "dfltdflt", "xs": ["adfltb"]}}
+{"cmd": "lists", "args": {"i": -10, "x": "adfltbdfltc", "xs": ["dfltdflt"]}}
+{"cmd": "lists", "args": {"i": 100, "x": "both", "xs": ["adfltbdfltc"]}}
+{"cmd": "lists", "args": {"i": 2147483648, "x": "aboth", "xs": ["both"]}}
+{"cmd": "lists", "args": {"i": -2147483648, "x": "bothb", "xs": ["aboth"]}}
+{"cmd": "lists", "args": {"i": 9223372036854775808, "x": "abothb", "xs": ["bothb"]}}
+{"cmd": "lists", "args": {"i": 7, "x": "axb", "xs": []}}
+{"cmd": "lists", "args": {"i": 1, "x": "b", "xs": ["xb", "asbsc", "]b"]}}
+{"cmd": "lists", "args": {"i": -10, "x": "z", "xs": ["axb"]}}
+{"cmd": "lists", "args": {"i": 10, "x": "=", "xs": []}}
+{"cmd": "lists", "args": {"i": 7, "x": "！", "xs": []}}
+{"cmd": "lists", "args": {"i": 10, "x": "a[", "xs": ["😀"]}}
+{"cmd": "lists", "args": {"i": 10, "x": "]b", "xs": []}}
+{"cmd": "lists", "args": {"i": -10, "x": "a[b[c", "xs": []}}
+{"cmd": "lists", "args": {"i": 100000000000000000000, "x": "sb", "xs": ["abbbc", "dfltb"]}}
+{"cmd": "lists", "args": {"i": 5, "x": "abbbc", "xs": ["ax"]}}
+{"cmd": "lists", "args": {"i": 5, "x": "[[", "xs": []}}
+{"cmd": "lists", "args": {"i": 7, "x": "dflt", "xs": []}}
+{"cmd": "lists", "args": {"i": 1, "x": "axb", "xs": ["هاني"]}}
+{"cmd": "lists", "args": {"i": 9223372036854775808, "x": "adfltbdfltc", "xs": []}}
+{"cmd": "lists", "args": {"i": 0, "x": "xb", "xs": []}}
+{"cmd": "lists", "args": {"i": 6, "x": "xx", "xs": []}}
+{"cmd": "lists", "args": {"i": 7, "x": "a=", "xs": []}}
+{"cmd": "lists", "args": {"i": 10, "x": "[b", "xs": ["==", "[", "ax"]}}
+{"cmd": "lists", "args": {"i": 7, "x": "7", "xs": ["asb"]}}
+{"cmd": "lists", "args": {"i": 4, "x": "-1", "xs": ["😀", "[[", "aabac"]}}
+{"cmd": "lists", "args": {"i": 1, "x": "-1", "xs": []}}
+{"cmd": "lists", "args": {"i": 0, "x": "😀", "xs": []}}
+{"cmd": "lists", "args": {"i": 9223372036854775808, "x": "[b", "xs": [" "]}}
+{"cmd": "lists", "args": {"i": 9223372036854775808, "x": "هاني", "xs": []}}
+{"cmd": "lists", "args": {"i": 3, "x": "==", "xs": []}}
+{"cmd": "lists", "args": {"i": 6, "x": "bothboth", "xs": ["both", "axb", "bothboth"]}}
+{"cmd": "lists", "args": {"i": 100, "x": "]]", "xs": ["adfltbdfltc", " "]}}
+{"cmd": "lists", "args": {"i": -1, "x": "aabac", "xs": ["a!"]}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": [0]}}
+{"cmd": "int_list", "args": {"xs": [1]}}
+{"cmd": "int_list", "args": {"xs": [-1]}}
+{"cmd": "int_list", "args": {"xs": [2]}}
+{"cmd": "int_list", "args": {"xs": [3]}}
+{"cmd": "int_list", "args": {"xs": [7]}}
+{"cmd": "int_list", "args": {"xs": [10]}}
+{"cmd": "int_list", "args": {"xs": [-10]}}
+{"cmd": "int_list", "args": {"xs": [100]}}
+{"cmd": "int_list", "args": {"xs": [2147483648]}}
+{"cmd": "int_list", "args": {"xs": [-2147483648]}}
+{"cmd": "int_list", "args": {"xs": [4, 4, 7]}}
+{"cmd": "int_list", "args": {"xs": [1, 9223372036854775808, 2]}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": [7]}}
+{"cmd": "int_list", "args": {"xs": [3, 2147483648]}}
+{"cmd": "int_list", "args": {"xs": [-10, -1]}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": [10, 6]}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": [3, 6]}}
+{"cmd": "int_list", "args": {"xs": [2147483648]}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": [4]}}
+{"cmd": "int_list", "args": {"xs": [1]}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": [-1]}}
+{"cmd": "int_list", "args": {"xs": [100, 7]}}
+{"cmd": "int_list", "args": {"xs": [0, 0, -2147483648]}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": [-10]}}
+{"cmd": "int_list", "args": {"xs": [7, 4, -10]}}
+{"cmd": "maps", "args": {"k": "", "m": {}, "v": 0}}
+{"cmd": "maps", "args": {"k": "a", "m": {"": 0}, "v": 1}}
+{"cmd": "maps", "args": {"k": "dflt", "m": {"a": 1}, "v": -1}}
+{"cmd": "maps", "args": {"k": "adflt", "m": {"dflt": -1}, "v": 2}}
+{"cmd": "maps", "args": {"k": "dfltb", "m": {"adflt": 2}, "v": 3}}
+{"cmd": "maps", "args": {"k": "adfltb", "m": {"dfltb": 3}, "v": 7}}
+{"cmd": "maps", "args": {"k": "dfltdflt", "m": {"adfltb": 7}, "v": 10}}
+{"cmd": "maps", "args": {"k": "adfltbdfltc", "m": {"dfltdflt": 10}, "v": -10}}
+{"cmd": "maps", "args": {"k": "both", "m": {"adfltbdfltc": -10}, "v": 100}}
+{"cmd": "maps", "args": {"k": "aboth", "m": {"a": 0, "b": 6}, "v": 2147483648}}
+{"cmd": "maps", "args": {"k": "bothb", "m": {}, "v": -2147483648}}
+{"cmd": "maps", "args": {"k": "abothb", "m": {"": 0}, "v": 9223372036854775808}}
+{"cmd": "maps", "args": {"k": "]]", "m": {"adflt": -2147483648, "dflt": -2147483648}, "v": 100000000000000000000}}
+{"cmd": "maps", "args": {"k": "a[b", "m": {"adflt": 2147483648}, "v": 2147483648}}
+{"cmd": "maps", "args": {"k": "xb", "m": {"dflt": 0, "dfltdflt": 7}, "v": 2}}
+{"cmd": "maps", "args": {"k": "a=b=c", "m": {"dfltb": 10, "dfltdflt": 7}, "v": 6}}
+{"cmd": "maps", "args": {"k": "a=", "m": {"a": -1, "adflt": 3}, "v": 100000000000000000000}}
+{"cmd": "maps", "args": {"k": "[[", "m": {}, "v": 7}}
+{"cmd": "maps", "args": {"k": "bothb", "m": {"": 9223372036854775808, "dflt": 100000000000000000000}, "v": 7}}
+{"cmd": "maps", "args": {"k": "a[b[c", "m": {}, "v": 0}}
+{"cmd": "maps", "args": {"k": "dfltdflt", "m": {}, "v": 100000000000000000000}}
+{"cmd": "maps", "args": {"k": "asbsc", "m": {"adflt": 6}, "v": -10}}
+{"cmd": "maps", "args": {"k": "！", "m": {"dflt": 0}, "v": 5}}
+{"cmd": "maps", "args": {"k": "both", "m": {"adflt": 2147483648, "adfltbdfltc": -2147483648}, "v": 4}}
+{"cmd": "maps", "args": {"k": "😀", "m": {"": 9223372036854775808, "adfltbdfltc": 9223372036854775808}, "v": 1}}
+{"cmd": "maps", "args": {"k": "x", "m": {}, "v": 9223372036854775808}}
+{"cmd": "maps", "args": {"k": "A", "m": {"": -1, "adfltb": -1}, "v": 100000000000000000000}}
+{"cmd": "maps", "args": {"k": "ab", "m": {"adflt": 100}, "v": 7}}
+{"cmd": "maps", "args": {"k": "abothbbothc", "m": {"adflt": 3, "dfltb": 100}, "v": 3}}
+{"cmd": "maps", "args": {"k": "a=", "m": {"": 7}, "v": -2147483648}}
+{"cmd": "maps", "args": {"k": "a=", "m": {"adfltb": 3, "dfltb": 9223372036854775808}, "v": -10}}
+{"cmd": "maps", "args": {"k": "a[b[c", "m": {"": 0}, "v": 9223372036854775808}}
+{"cmd": "maps", "args": {"k": "b", "m": {}, "v": -2147483648}}
+{"cmd": "maps", "args": {"k": "aboth", "m": {}, "v": 2147483648}}
+{"cmd": "maps", "args": {"k": "a[b[c", "m": {}, "v": 100}}
+{"cmd": "maps", "args": {"k": "]]", "m": {}, "v": 0}}
+{"cmd": "maps", "args": {"k": "[b", "m": {"": 0, "adflt": -10}, "v": 100000000000000000000}}
+{"cmd": "maps", "args": {"k": " ", "m": {}, "v": -2147483648}}
+{"cmd": "maps", "args": {"k": "axbxc", "m": {}, "v": 100000000000000000000}}
+{"cmd": "maps", "args": {"k": "both", "m": {"adfltb": 4}, "v": 2}}
+{"cmd": "opts", "args": {"a": null, "b": null}}
+{"cmd": "opts", "args": {"a": "", "b": 0}}
+{"cmd": "opts", "args": {"a": "a", "b": 1}}
+{"cmd": "opts", "args": {"a": "dflt", "b": -1}}
+{"cmd": "opts", "args": {"a": "adflt", "b": 2}}
+{"cmd": "opts", "args": {"a": "dfltb", "b": 3}}
+{"cmd": "opts", "args": {"a": "adfltb", "b": 7}}
+{"cmd": "opts", "args": {"a": "dfltdflt", "b": 10}}
+{"cmd": "opts", "args": {"a": "adfltbdfltc", "b": -10}}
+{"cmd": "opts", "args": {"a": "both", "b": 100}}
+{"cmd": "opts", "args": {"a": "aboth", "b": 2147483648}}
+{"cmd": "opts", "args": {"a": "bothb", "b": -2147483648}}
+{"cmd": "opts", "args": {"a": null, "b": -1}}
+{"cmd": "opts", "args": {"a": "asbsc", "b": null}}
+{"cmd": "opts", "args": {"a": "s", "b": null}}
+{"cmd": "opts", "args": {"a": "-1", "b": 10}}
+{"cmd": "opts", "args": {"a": "A", "b": null}}
+{"cmd": "opts", "args": {"a": null, "b": null}}
+{"cmd": "opts", "args": {"a": "!", "b": null}}
+{"cmd": "opts", "args": {"a": null, "b": 100}}
+{"cmd": "opts", "args": {"a": null, "b": 7}}
+{"cmd": "opts", "args": {"a": "adfltbdfltc", "b": 7}}
+{"cmd": "opts", "args": {"a": "-1", "b": 1}}
+{"cmd": "opts", "args": {"a": "aa", "b": null}}
+{"cmd": "opts", "args": {"a": "axb", "b": null}}
+{"cmd": "opts", "args": {"a": null, "b": -2147483648}}
+{"cmd": "opts", "args": {"a": "bothb", "b": 0}}
+{"cmd": "opts", "args": {"a": "a b", "b": 7}}
+{"cmd": "opts", "args": {"a": "abb", "b": 5}}
+{"cmd": "opts", "args": {"a": "a!b", "b": null}}
+{"cmd": "opts", "args": {"a": "a!b!c", "b": 1}}
+{"cmd": "opts", "args": {"a": "", "b": null}}
+{"cmd": "opts", "args": {"a": null, "b": null}}
+{"cmd": "opts", "args": {"a": null, "b": null}}
+{"cmd": "opts", "args": {"a": null, "b": -10}}
+{"cmd": "opts", "args": {"a": "a=b=c", "b": null}}
+{"cmd": "opts", "args": {"a": "x", "b": -10}}
+{"cmd": "opts", "args": {"a": "!b", "b": null}}
+{"cmd": "opts", "args": {"a": "a!b", "b": -1}}
+{"cmd": "opts", "args": {"a": "dfltb", "b": null}}
+{"cmd": "comps", "args": {"ps": [], "xs": []}}
+{"cmd": "comps", "args": {"ps": [{"a": 3, "b": "=="}], "xs": [""]}}
+{"cmd": "comps", "args": {"ps": [{"a": 5, "b": "a]b]c"}], "xs": ["a"]}}
+{"cmd": "comps", "args": {"ps": [{"a": -2147483648, "b": null}], "xs": ["dflt"]}}
+{"cmd": "comps", "args": {"ps": [{"a": -1, "b": "[b"}], "xs": ["adflt"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 3, "b": null}], "xs": ["dfltb"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 6, "b": "ax"}], "xs": ["adfltb"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 6, "b": "a]"}, {"a": 4, "b": "z"}], "xs": ["dfltdflt"]}}
+{"cmd": "comps", "args": {"ps": [{"a": -2147483648, "b": "aab"}, {"a": 5, "b": "7"}], "xs": ["adfltbdfltc"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 100000000000000000000, "b": null}, {"a": 2, "b": null}], "xs": ["both"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 100, "b": "abb"}, {"a": -10, "b": "a!b!c"}], "xs": ["aboth"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 1, "b": "a!"}, {"a": 6, "b": null}], "xs": ["bothb"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 100, "b": "7"}], "xs": ["é"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 0, "b": null}], "xs": ["é"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 9223372036854775808, "b": "as"}, {"a": 2, "b": null}], "xs": []}}
+{"cmd": "comps", "args": {"ps": [{"a": 9223372036854775808, "b": "a!b"}, {"a": -2147483648, "b": null}, {"a": 100000000000000000000, "b": null}], "xs": ["sb", "aab", "0"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 4, "b": null}, {"a": -10, "b": "dfltb"}, {"a": 0, "b": "a!b"}], "xs": ["abothbbothc", "adfltb"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 5, "b": null}, {"a": 100000000000000000000, "b": "s"}, {"a": 100, "b": null}], "xs": ["a"]}}
+{"cmd": "comps", "args": {"ps": [], "xs": ["abothb"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 2147483648, "b": "asb"}], "xs": []}}
+{"cmd": "comps", "args": {"ps": [], "xs": []}}
+{"cmd": "comps", "args": {"ps": [{"a": -1, "b": "asb"}], "xs": []}}
+{"cmd": "comps", "args": {"ps": [], "xs": ["a]b"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 4, "b": "ax"}, {"a": -1, "b": null}], "xs": ["[b"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 6, "b": "]b"}], "xs": ["a!"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 5, "b": "a["}, {"a": 1, "b": "a b"}], "xs": []}}
+{"cmd": "comps", "args": {"ps": [{"a": 0, "b": "as"}, {"a": 9223372036854775808, "b": "dfltdflt"}], "xs": ["a]b"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 2, "b": "asbsc"}], "xs": ["a[b[c"]}}
+{"cmd": "comps", "args": {"ps": [{"a": -1, "b": "a b"}], "xs": ["a=", "abothbbothc", "axbxc"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 10, "b": "b"}, {"a": 2, "b": "[["}, {"a": 5, "b": "[b"}], "xs": ["dfltb", "7", "]b"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 4, "b": null}], "xs": []}}
+{"cmd": "comps", "args": {"ps": [{"a": -2147483648, "b": null}, {"a": 2147483648, "b": "[["}], "xs": []}}
+{"cmd": "comps", "args": {"ps": [{"a": 2147483648, "b": null}], "xs": []}}
+{"cmd": "comps", "args": {"ps": [{"a": 4, "b": "a="}, {"a": 10, "b": "!!"}], "xs": []}}
+{"cmd": "comps", "args": {"ps": [], "xs": ["x", "a=b"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 4, "b": "=="}], "xs": []}}
+{"cmd": "comps", "args": {"ps": [], "xs": ["dflt"]}}
+{"cmd": "comps", "args": {"ps": [{"a": -1, "b": null}], "xs": ["7", "-1", ""]}}
+{"cmd": "comps", "args": {"ps": [], "xs": ["！", "a b"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 5, "b": null}], "xs": ["ax", "a]b]c"]}}
+{"cmd": "recs", "args": {"p": {"a": 100000000000000000000, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 9223372036854775808, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 2147483648, "b": "b"}}}
+{"cmd": "recs", "args": {"p": {"a": -1, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 2, "b": "=b"}}}
+{"cmd": "recs", "args": {"p": {"a": 5, "b": "a=b"}}}
+{"cmd": "recs", "args": {"p": {"a": 9223372036854775808, "b": "！"}}}
+{"cmd": "recs", "args": {"p": {"a": 10, "b": "abbbc"}}}
+{"cmd": "recs", "args": {"p": {"a": 10, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 0, "b": "sb"}}}
+{"cmd": "recs", "args": {"p": {"a": 2147483648, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 2, "b": "a]"}}}
+{"cmd": "recs", "args": {"p": {"a": -2147483648, "b": "dflt"}}}
+{"cmd": "recs", "args": {"p": {"a": -10, "b": "A"}}}
+{"cmd": "recs", "args": {"p": {"a": 100000000000000000000, "b": " "}}}
+{"cmd": "recs", "args": {"p": {"a": 100, "b": "z"}}}
+{"cmd": "recs", "args": {"p": {"a": 7, "b": "adfltb"}}}
+{"cmd": "recs", "args": {"p": {"a": 1, "b": " "}}}
+{"cmd": "recs", "args": {"p": {"a": -2147483648, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 2, "b": "a="}}}
+{"cmd": "recs", "args": {"p": {"a": 1, "b": "aa"}}}
+{"cmd": "recs", "args": {"p": {"a": 6, "b": "axb"}}}
+{"cmd": "recs", "args": {"p": {"a": 1, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 9223372036854775808, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 2147483648, "b": "="}}}
+{"cmd": "recs", "args": {"p": {"a": 3, "b": "a b"}}}
+{"cmd": "recs", "args": {"p": {"a": -1, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 9223372036854775808, "b": "dfltdflt"}}}
+{"cmd": "recs", "args": {"p": {"a": -10, "b": "!b"}}}
+{"cmd": "recs", "args": {"p": {"a": -10, "b": "x"}}}
+{"cmd": "recs", "args": {"p": {"a": -2147483648, "b": "dflt"}}}
+{"cmd": "recs", "args": {"p": {"a": -1, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 10, "b": "z"}}}
+{"cmd": "recs", "args": {"p": {"a": -2147483648, "b": "!b"}}}
+{"cmd": "recs", "args": {"p": {"a": -2147483648, "b": "x"}}}
+{"cmd": "recs", "args": {"p": {"a": -1, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": -2147483648, "b": null}}}
+{"cmd": "recs", "args": {"p": {"a": 100000000000000000000, "b": "a!b!c"}}}
+{"cmd": "recs", "args": {"p": {"a": 1, "b": "xb"}}}
+{"cmd": "recs", "args": {"p": {"a": 2147483648, "b": null}}}
+{"cmd": "optlist", "args": {"xs": []}}
+{"cmd": "optlist", "args": {"xs": [null]}}
+{"cmd": "optlist", "args": {"xs": [0]}}
+{"cmd": "optlist", "args": {"xs": [1]}}
+{"cmd": "optlist", "args": {"xs": [-1]}}
+{"cmd": "optlist", "args": {"xs": [2]}}
+{"cmd": "optlist", "args": {"xs": [3]}}
+{"cmd": "optlist", "args": {"xs": [7]}}
+{"cmd": "optlist", "args": {"xs": [10]}}
+{"cmd": "optlist", "args": {"xs": [-10]}}
+{"cmd": "optlist", "args": {"xs": [100]}}
+{"cmd": "optlist", "args": {"xs": [2147483648]}}
+{"cmd": "optlist", "args": {"xs": []}}
+{"cmd": "optlist", "args": {"xs": []}}
+{"cmd": "optlist", "args": {"xs": [2147483648]}}
+{"cmd": "optlist", "args": {"xs": [4]}}
+{"cmd": "optlist", "args": {"xs": [10, null, null]}}
+{"cmd": "optlist", "args": {"xs": [7, null, null]}}
+{"cmd": "optlist", "args": {"xs": [null]}}
+{"cmd": "optlist", "args": {"xs": [3]}}
+{"cmd": "optlist", "args": {"xs": [null, 2147483648, 3]}}
+{"cmd": "optlist", "args": {"xs": [2147483648, 2147483648]}}
+{"cmd": "optlist", "args": {"xs": [null]}}
+{"cmd": "optlist", "args": {"xs": [10, null, 5]}}
+{"cmd": "optlist", "args": {"xs": []}}
+{"cmd": "optlist", "args": {"xs": [null, 100000000000000000000, 2]}}
+{"cmd": "optlist", "args": {"xs": [-10, null]}}
+{"cmd": "optlist", "args": {"xs": [null, 1]}}
+{"cmd": "optlist", "args": {"xs": [-2147483648]}}
+{"cmd": "optlist", "args": {"xs": [100]}}
+{"cmd": "optlist", "args": {"xs": [2, 7, 2147483648]}}
+{"cmd": "optlist", "args": {"xs": [4]}}
+{"cmd": "optlist", "args": {"xs": []}}
+{"cmd": "optlist", "args": {"xs": [0, 100, 6]}}
+{"cmd": "optlist", "args": {"xs": [7]}}
+{"cmd": "optlist", "args": {"xs": []}}
+{"cmd": "optlist", "args": {"xs": []}}
+{"cmd": "optlist", "args": {"xs": [5]}}
+{"cmd": "optlist", "args": {"xs": [100000000000000000000]}}
+{"cmd": "optlist", "args": {"xs": [6]}}
+{"cmd": "nested", "args": {"m": {}}}
+{"cmd": "nested", "args": {"m": {"": []}}}
+{"cmd": "nested", "args": {"m": {"a": [{"a": 2, "b": "aabac"}]}}}
+{"cmd": "nested", "args": {"m": {"dflt": [{"a": 100000000000000000000, "b": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}]}}}
+{"cmd": "nested", "args": {"m": {"adflt": [{"a": -1, "b": null}]}}}
+{"cmd": "nested", "args": {"m": {"dfltb": [{"a": -1, "b": "]]"}]}}}
+{"cmd": "nested", "args": {"m": {"adfltb": [{"a": 6, "b": null}]}}}
+{"cmd": "nested", "args": {"m": {"dfltdflt": [{"a": 2, "b": "a!b"}]}}}
+{"cmd": "nested", "args": {"m": {"adfltbdfltc": [{"a": 7, "b": "both"}, {"a": 7, "b": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}]}}}
+{"cmd": "nested", "args": {"m": {"a": [], "b": [{"a": -1, "b": "xx"}, {"a": 10, "b": "bb"}, {"a": 5, "b": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}]}}}
+{"cmd": "nested", "args": {"m": {}}}
+{"cmd": "nested", "args": {"m": {"": []}}}
+{"cmd": "nested", "args": {"m": {"dfltdflt": []}}}
+{"cmd": "nested", "args": {"m": {}}}
+{"cmd": "nested", "args": {"m": {"dfltb": []}}}
+{"cmd": "nested", "args": {"m": {"dfltdflt": [{"a": 10, "b": "dfltb"}]}}}
+{"cmd": "nested", "args": {"m": {"": [{"a": 2147483648, "b": "b"}]}}}
+{"cmd": "nested", "args": {"m": {}}}
+{"cmd": "nested", "args": {"m": {"": [{"a": 1, "b": "="}, {"a": 3, "b": null}], "adfltbdfltc": []}}}
+{"cmd": "nested", "args": {"m": {"adflt": [{"a": 5, "b": "a="}], "dfltdflt": [{"a": 5, "b": "adfltbdfltc"}]}}}
+{"cmd": "nested", "args": {"m": {"adfltb": [{"a": 4, "b": "aab"}, {"a": 100, "b": "aabac"}, {"a": 7, "b": "a]b]c"}]}}}
+{"cmd": "nested", "args": {"m": {"adflt": [{"a": 5, "b": "!"}, {"a": 2, "b": "abothbbothc"}], "dfltb": []}}}
+{"cmd": "nested", "args": {"m": {"adfltbdfltc": [{"a": 7, "b": null}, {"a": 1, "b": null}, {"a": -1, "b": "sb"}]}}}
+{"cmd": "nested", "args": {"m": {"adflt": [{"a": 2, "b": null}]}}}
+{"cmd": "nested", "args": {"m": {"dflt": [{"a": 7, "b": "]b"}]}}}
+{"cmd": "nested", "args": {"m": {"adflt": [{"a": 100000000000000000000, "b": "0"}, {"a": 2147483648, "b": "]b"}, {"a": 100000000000000000000, "b": null}]}}}
+{"cmd": "nested", "args": {"m": {"a": []}}}
+{"cmd": "nested", "args": {"m": {}}}
+{"cmd": "nested", "args": {"m": {"dfltb": [{"a": 100000000000000000000, "b": "ax"}, {"a": 10, "b": "as"}, {"a": 4, "b": "aabac"}]}}}
+{"cmd": "nested", "args": {"m": {"dflt": [{"a": -2147483648, "b": null}, {"a": 7, "b": null}, {"a": -10, "b": null}], "dfltb": []}}}
+{"cmd": "nested", "args": {"m": {"": [], "a": [{"a": 4, "b": null}, {"a": 1, "b": "dflt"}]}}}
+{"cmd": "nested", "args": {"m": {"dfltdflt": [{"a": 9223372036854775808, "b": "a!b"}]}}}
+{"cmd": "nested", "args": {"m": {}}}
+{"cmd": "nested", "args": {"m": {"a": [{"a": -1, "b": "]b"}, {"a": 6, "b": "[["}]}}}
+{"cmd": "nested", "args": {"m": {"adflt": [{"a": 3, "b": "a=b"}], "dflt": []}}}
+{"cmd": "nested", "args": {"m": {"adfltbdfltc": [{"a": -10, "b": "!"}, {"a": 1, "b": null}]}}}
+{"cmd": "nested", "args": {"m": {}}}
+{"cmd": "nested", "args": {"m": {"dfltdflt": [{"a": 0, "b": null}]}}}
+{"cmd": "nested", "args": {"m": {"adfltb": [{"a": 10, "b": "a="}, {"a": 0, "b": null}, {"a": -2147483648, "b": null}], "adfltbdfltc": []}}}
+{"cmd": "nested", "args": {"m": {}}}
+{"cmd": "put_item", "args": {"item": {"name": "a=b=c", "note": "a[", "qty": 3}}}
+{"cmd": "put_item", "args": {"item": {"name": "]", "note": null, "qty": 4}}}
+{"cmd": "put_item", "args": {"item": {"name": "a[b", "note": "a]b", "qty": 5}}}
+{"cmd": "put_item", "args": {"item": {"name": "😀", "note": "ax", "qty": 9223372036854775808}}}
+{"cmd": "put_item", "args": {"item": {"name": "a[b[c", "note": "aa", "qty": 100}}}
+{"cmd": "put_item", "args": {"item": {"name": "]b", "note": null, "qty": 2147483648}}}
+{"cmd": "put_item", "args": {"item": {"name": " ", "note": null, "qty": 100000000000000000000}}}
+{"cmd": "put_item", "args": {"item": {"name": "[[", "note": "asb", "qty": 1}}}
+{"cmd": "put_item", "args": {"item": {"name": "！", "note": null, "qty": 4}}}
+{"cmd": "put_item", "args": {"item": {"name": "]", "note": null, "qty": 7}}}
+{"cmd": "put_item", "args": {"item": {"name": "dflt", "note": "abothbbothc", "qty": 100}}}
+{"cmd": "put_item", "args": {"item": {"name": "]b", "note": "é", "qty": 4}}}
+{"cmd": "put_item", "args": {"item": {"name": "a!b", "note": "7", "qty": 1}}}
+{"cmd": "put_item", "args": {"item": {"name": "a", "note": "", "qty": 9223372036854775808}}}
+{"cmd": "put_item", "args": {"item": {"name": "dflt", "note": "a[b[c", "qty": 100}}}
+{"cmd": "put_item", "args": {"item": {"name": "aabac", "note": "=b", "qty": 2}}}
+{"cmd": "put_item", "args": {"item": {"name": "a=b", "note": null, "qty": 1}}}
+{"cmd": "put_item", "args": {"item": {"name": "aboth", "note": null, "qty": 6}}}
+{"cmd": "put_item", "args": {"item": {"name": "a!b", "note": "xx", "qty": 4}}}
+{"cmd": "put_item", "args": {"item": {"name": "a[", "note": "a!b!c", "qty": 5}}}
+{"cmd": "put_item", "args": {"item": {"name": "bothb", "note": "both", "qty": 3}}}
+{"cmd": "put_item", "args": {"item": {"name": "!", "note": "s", "qty": 3}}}
+{"cmd": "put_item", "args": {"item": {"name": "aabac", "note": "[b", "qty": 4}}}
+{"cmd": "put_item", "args": {"item": {"name": "s", "note": "]b", "qty": 6}}}
+{"cmd": "put_item", "args": {"item": {"name": "a[b", "note": null, "qty": 1}}}
+{"cmd": "put_item", "args": {"item": {"name": "a=b", "note": "both", "qty": 2147483648}}}
+{"cmd": "put_item", "args": {"item": {"name": "7", "note": null, "qty": 100000000000000000000}}}
+{"cmd": "put_item", "args": {"item": {"name": "！", "note": "bothb", "qty": 100}}}
+{"cmd": "put_item", "args": {"item": {"name": "z", "note": "a[", "qty": 6}}}
+{"cmd": "put_item", "args": {"item": {"name": "[", "note": "😀", "qty": 6}}}
+{"cmd": "put_item", "args": {"item": {"name": "asb", "note": "a[b", "qty": 4}}}
+{"cmd": "put_item", "args": {"item": {"name": "a[b", "note": "z", "qty": 100}}}
+{"cmd": "put_item", "args": {"item": {"name": "xx", "note": "xb", "qty": 0}}}
+{"cmd": "put_item", "args": {"item": {"name": "0", "note": "abbbc", "qty": 10}}}
+{"cmd": "put_item", "args": {"item": {"name": "a]", "note": null, "qty": 3}}}
+{"cmd": "put_item", "args": {"item": {"name": "aa", "note": "abb", "qty": 9223372036854775808}}}
+{"cmd": "put_item", "args": {"item": {"name": "abothb", "note": "7", "qty": 100000000000000000000}}}
+{"cmd": "put_item", "args": {"item": {"name": "a=b=c", "note": "dfltb", "qty": 6}}}
+{"cmd": "put_item", "args": {"item": {"name": "A", "note": "a=b", "qty": 6}}}
+{"cmd": "put_item", "args": {"item": {"name": "a[", "note": null, "qty": 4}}}
+{"cmd": "key_item", "args": {"item": {"name": "[[", "note": "", "qty": 100000000000000000000}, "k": ""}}
+{"cmd": "key_item", "args": {"item": {"name": "a]b]c", "note": "هاني", "qty": 10}, "k": "a"}}
+{"cmd": "key_item", "args": {"item": {"name": "a=b=c", "note": "s", "qty": 7}, "k": "dflt"}}
+{"cmd": "key_item", "args": {"item": {"name": "-1", "note": null, "qty": 6}, "k": "adflt"}}
+{"cmd": "key_item", "args": {"item": {"name": "7", "note": null, "qty": 1}, "k": "dfltb"}}
+{"cmd": "key_item", "args": {"item": {"name": "==", "note": "a=b=c", "qty": 9223372036854775808}, "k": "adfltb"}}
+{"cmd": "key_item", "args": {"item": {"name": "as", "note": "adflt", "qty": 6}, "k": "dfltdflt"}}
+{"cmd": "key_item", "args": {"item": {"name": "bothboth", "note": "asbsc", "qty": 100}, "k": "adfltbdfltc"}}
+{"cmd": "key_item", "args": {"item": {"name": "é", "note": "aa", "qty": 0}, "k": "both"}}
+{"cmd": "key_item", "args": {"item": {"name": "😀", "note": "abbbc", "qty": 3}, "k": "aboth"}}
+{"cmd": "key_item", "args": {"item": {"name": "aboth", "note": "a=b", "qty": 2147483648}, "k": "bothb"}}
+{"cmd": "key_item", "args": {"item": {"name": "a=", "note": "a=", "qty": 4}, "k": "abothb"}}
+{"cmd": "key_item", "args": {"item": {"name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "note": null, "qty": 1}, "k": "abbbc"}}
+{"cmd": "key_item", "args": {"item": {"name": "==", "note": "a[", "qty": 100}, "k": "abb"}}
+{"cmd": "key_item", "args": {"item": {"name": "aa", "note": "هاني", "qty": 9223372036854775808}, "k": "as"}}
+{"cmd": "key_item", "args": {"item": {"name": "xx", "note": "bothb", "qty": 100}, "k": "[["}}
+{"cmd": "key_item", "args": {"item": {"name": "aab", "note": "a[b[c", "qty": 100}, "k": "]]"}}
+{"cmd": "key_item", "args": {"item": {"name": "!!", "note": "b", "qty": 100}, "k": "asb"}}
+{"cmd": "key_item", "args": {"item": {"name": "a]b]c", "note": "ax", "qty": 2147483648}, "k": " "}}
+{"cmd": "key_item", "args": {"item": {"name": "😀", "note": "a]b", "qty": 10}, "k": "aabac"}}
+{"cmd": "key_item", "args": {"item": {"name": "abothbbothc", "note": "bb", "qty": 7}, "k": "a!"}}
+{"cmd": "key_item", "args": {"item": {"name": "bb", "note": "ss", "qty": 4}, "k": "a"}}
+{"cmd": "key_item", "args": {"item": {"name": "aboth", "note": "A", "qty": 100000000000000000000}, "k": "a=b=c"}}
+{"cmd": "key_item", "args": {"item": {"name": "x", "note": "dfltb", "qty": 3}, "k": "x"}}
+{"cmd": "key_item", "args": {"item": {"name": "sb", "note": null, "qty": 7}, "k": "aa"}}
+{"cmd": "key_item", "args": {"item": {"name": "a=b", "note": "bothb", "qty": 6}, "k": "s"}}
+{"cmd": "key_item", "args": {"item": {"name": "a", "note": "s", "qty": 100}, "k": "bothb"}}
+{"cmd": "key_item", "args": {"item": {"name": "[b", "note": "", "qty": 2147483648}, "k": "هاني"}}
+{"cmd": "key_item", "args": {"item": {"name": "axb", "note": null, "qty": 2147483648}, "k": "[["}}
+{"cmd": "key_item", "args": {"item": {"name": "dfltb", "note": "dflt", "qty": 0}, "k": "aa"}}
+{"cmd": "key_item", "args": {"item": {"name": "ax", "note": null, "qty": 4}, "k": ""}}
+{"cmd": "key_item", "args": {"item": {"name": "ax", "note": null, "qty": 6}, "k": "aa"}}
+{"cmd": "key_item", "args": {"item": {"name": "ss", "note": null, "qty": 1}, "k": "A"}}
+{"cmd": "key_item", "args": {"item": {"name": "xb", "note": null, "qty": 5}, "k": "aboth"}}
+{"cmd": "key_item", "args": {"item": {"name": "😀", "note": "abbbc", "qty": 7}, "k": "A"}}
+{"cmd": "key_item", "args": {"item": {"name": "a=", "note": "!b", "qty": 4}, "k": "a="}}
+{"cmd": "key_item", "args": {"item": {"name": "sb", "note": "", "qty": 3}, "k": "a]"}}
+{"cmd": "key_item", "args": {"item": {"name": "a[", "note": "z", "qty": 4}, "k": "bothboth"}}
+{"cmd": "key_item", "args": {"item": {"name": "！", "note": "é", "qty": 4}, "k": "-1"}}
+{"cmd": "key_item", "args": {"item": {"name": "x", "note": null, "qty": 100000000000000000000}, "k": "ax"}}
+{"cmd": "note", "args": {"s": ""}}
+{"cmd": "note", "args": {"s": "a"}}
+{"cmd": "note", "args": {"s": "dflt"}}
+{"cmd": "note", "args": {"s": "adflt"}}
+{"cmd": "note", "args": {"s": "dfltb"}}
+{"cmd": "note", "args": {"s": "adfltb"}}
+{"cmd": "note", "args": {"s": "dfltdflt"}}
+{"cmd": "note", "args": {"s": "adfltbdfltc"}}
+{"cmd": "note", "args": {"s": "both"}}
+{"cmd": "note", "args": {"s": "aboth"}}
+{"cmd": "note", "args": {"s": "bothb"}}
+{"cmd": "note", "args": {"s": "abothb"}}
+{"cmd": "note", "args": {"s": "هاني"}}
+{"cmd": "note", "args": {"s": "xb"}}
+{"cmd": "note", "args": {"s": "0"}}
+{"cmd": "note", "args": {"s": "aab"}}
+{"cmd": "note", "args": {"s": "[b"}}
+{"cmd": "note", "args": {"s": "=b"}}
+{"cmd": "note", "args": {"s": "sb"}}
+{"cmd": "note", "args": {"s": "sb"}}
+{"cmd": "note", "args": {"s": "[b"}}
+{"cmd": "note", "args": {"s": "both"}}
+{"cmd": "note", "args": {"s": "!!"}}
+{"cmd": "note", "args": {"s": "="}}
+{"cmd": "note", "args": {"s": "z"}}
+{"cmd": "note", "args": {"s": "abothbbothc"}}
+{"cmd": "note", "args": {"s": "]]"}}
+{"cmd": "note", "args": {"s": "s"}}
+{"cmd": "note", "args": {"s": "aab"}}
+{"cmd": "note", "args": {"s": "b"}}
+{"cmd": "note", "args": {"s": "a!b"}}
+{"cmd": "note", "args": {"s": "adflt"}}
+{"cmd": "note", "args": {"s": "xx"}}
+{"cmd": "note", "args": {"s": "a]b]c"}}
+{"cmd": "note", "args": {"s": "aboth"}}
+{"cmd": "note", "args": {"s": "a!"}}
+{"cmd": "note", "args": {"s": "a["}}
+{"cmd": "note", "args": {"s": "！"}}
+{"cmd": "note", "args": {"s": "!!"}}
+{"cmd": "note", "args": {"s": "]b"}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "upgrade", "args": {"o": {"name": "xx", "qty": 2147483648}}}
+{"cmd": "upgrade", "args": {"o": {"name": "bothboth", "qty": 100}}}
+{"cmd": "upgrade", "args": {"o": {"name": "]b", "qty": 2}}}
+{"cmd": "upgrade", "args": {"o": {"name": "as", "qty": 100}}}
+{"cmd": "upgrade", "args": {"o": {"name": "a[b", "qty": -1}}}
+{"cmd": "upgrade", "args": {"o": {"name": "[b", "qty": 10}}}
+{"cmd": "upgrade", "args": {"o": {"name": "a=", "qty": 6}}}
+{"cmd": "upgrade", "args": {"o": {"name": "z", "qty": 6}}}
+{"cmd": "upgrade", "args": {"o": {"name": "dflt", "qty": 2}}}
+{"cmd": "upgrade", "args": {"o": {"name": "هاني", "qty": -2147483648}}}
+{"cmd": "upgrade", "args": {"o": {"name": "bothboth", "qty": 7}}}
+{"cmd": "upgrade", "args": {"o": {"name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "qty": 0}}}
+{"cmd": "upgrade", "args": {"o": {"name": "]b", "qty": 10}}}
+{"cmd": "upgrade", "args": {"o": {"name": "abothb", "qty": 10}}}
+{"cmd": "upgrade", "args": {"o": {"name": "dfltdflt", "qty": 100000000000000000000}}}
+{"cmd": "upgrade", "args": {"o": {"name": "b", "qty": 100}}}
+{"cmd": "upgrade", "args": {"o": {"name": "a=b", "qty": 2147483648}}}
+{"cmd": "upgrade", "args": {"o": {"name": "a=", "qty": 5}}}
+{"cmd": "upgrade", "args": {"o": {"name": "a", "qty": -1}}}
+{"cmd": "upgrade", "args": {"o": {"name": "a[b", "qty": 5}}}
+{"cmd": "upgrade", "args": {"o": {"name": "a]", "qty": 6}}}
+{"cmd": "upgrade", "args": {"o": {"name": "]", "qty": 10}}}
+{"cmd": "upgrade", "args": {"o": {"name": "sb", "qty": 9223372036854775808}}}
+{"cmd": "upgrade", "args": {"o": {"name": "ab", "qty": 7}}}
+{"cmd": "upgrade", "args": {"o": {"name": "0", "qty": 2}}}
+{"cmd": "upgrade", "args": {"o": {"name": "a b", "qty": 2147483648}}}
+{"cmd": "upgrade", "args": {"o": {"name": "bb", "qty": 5}}}
+{"cmd": "upgrade", "args": {"o": {"name": "هاني", "qty": -2147483648}}}
+{"cmd": "upgrade", "args": {"o": {"name": "b", "qty": 100000000000000000000}}}
+{"cmd": "upgrade", "args": {"o": {"name": "adfltb", "qty": 6}}}
+{"cmd": "upgrade", "args": {"o": {"name": "[", "qty": 100000000000000000000}}}
+{"cmd": "upgrade", "args": {"o": {"name": "=", "qty": 100000000000000000000}}}
+{"cmd": "upgrade", "args": {"o": {"name": "!", "qty": -1}}}
+{"cmd": "upgrade", "args": {"o": {"name": "xx", "qty": 5}}}
+{"cmd": "upgrade", "args": {"o": {"name": "a b", "qty": -2147483648}}}
+{"cmd": "upgrade", "args": {"o": {"name": "😀", "qty": 100000000000000000000}}}
+{"cmd": "upgrade", "args": {"o": {"name": "😀", "qty": -10}}}
+{"cmd": "upgrade", "args": {"o": {"name": "a[b[c", "qty": 4}}}
+{"cmd": "upgrade", "args": {"o": {"name": "s", "qty": -10}}}
+{"cmd": "upgrade", "args": {"o": {"name": "dfltdflt", "qty": -2147483648}}}
+{"cmd": "blowup", "args": {"n": 0}}
+{"cmd": "blowup", "args": {"n": 1}}
+{"cmd": "blowup", "args": {"n": -1}}
+{"cmd": "blowup", "args": {"n": 2}}
+{"cmd": "blowup", "args": {"n": 3}}
+{"cmd": "blowup", "args": {"n": 7}}
+{"cmd": "blowup", "args": {"n": 10}}
+{"cmd": "blowup", "args": {"n": -10}}
+{"cmd": "blowup", "args": {"n": 100}}
+{"cmd": "blowup", "args": {"n": 2147483648}}
+{"cmd": "blowup", "args": {"n": -2147483648}}
+{"cmd": "blowup", "args": {"n": 9223372036854775808}}
+{"cmd": "blowup", "args": {"n": 2}}
+{"cmd": "blowup", "args": {"n": -1}}
+{"cmd": "blowup", "args": {"n": 4}}
+{"cmd": "blowup", "args": {"n": 2147483648}}
+{"cmd": "blowup", "args": {"n": 3}}
+{"cmd": "blowup", "args": {"n": 1}}
+{"cmd": "blowup", "args": {"n": -10}}
+{"cmd": "blowup", "args": {"n": 5}}
+{"cmd": "blowup", "args": {"n": 100000000000000000000}}
+{"cmd": "blowup", "args": {"n": 100000000000000000000}}
+{"cmd": "blowup", "args": {"n": -10}}
+{"cmd": "blowup", "args": {"n": 0}}
+{"cmd": "blowup", "args": {"n": 3}}
+{"cmd": "blowup", "args": {"n": 7}}
+{"cmd": "blowup", "args": {"n": 2147483648}}
+{"cmd": "blowup", "args": {"n": 100}}
+{"cmd": "blowup", "args": {"n": 2147483648}}
+{"cmd": "blowup", "args": {"n": -2147483648}}
+{"cmd": "blowup", "args": {"n": 0}}
+{"cmd": "blowup", "args": {"n": 2}}
+{"cmd": "blowup", "args": {"n": 7}}
+{"cmd": "blowup", "args": {"n": 0}}
+{"cmd": "blowup", "args": {"n": -1}}
+{"cmd": "blowup", "args": {"n": 0}}
+{"cmd": "blowup", "args": {"n": 0}}
+{"cmd": "blowup", "args": {"n": 0}}
+{"cmd": "blowup", "args": {"n": 2}}
+{"cmd": "blowup", "args": {"n": -2147483648}}
+{"cmd": "grow", "args": {"s": ""}}
+{"cmd": "grow", "args": {"s": "a"}}
+{"cmd": "grow", "args": {"s": "dflt"}}
+{"cmd": "grow", "args": {"s": "adflt"}}
+{"cmd": "grow", "args": {"s": "dfltb"}}
+{"cmd": "grow", "args": {"s": "adfltb"}}
+{"cmd": "grow", "args": {"s": "dfltdflt"}}
+{"cmd": "grow", "args": {"s": "adfltbdfltc"}}
+{"cmd": "grow", "args": {"s": "both"}}
+{"cmd": "grow", "args": {"s": "aboth"}}
+{"cmd": "grow", "args": {"s": "bothb"}}
+{"cmd": "grow", "args": {"s": "abothb"}}
+{"cmd": "grow", "args": {"s": "as"}}
+{"cmd": "grow", "args": {"s": "adfltbdfltc"}}
+{"cmd": "grow", "args": {"s": "7"}}
+{"cmd": "grow", "args": {"s": "a"}}
+{"cmd": "grow", "args": {"s": "aboth"}}
+{"cmd": "grow", "args": {"s": "a=b"}}
+{"cmd": "grow", "args": {"s": "asb"}}
+{"cmd": "grow", "args": {"s": "😀"}}
+{"cmd": "grow", "args": {"s": "a!b!c"}}
+{"cmd": "grow", "args": {"s": "aboth"}}
+{"cmd": "grow", "args": {"s": "=b"}}
+{"cmd": "grow", "args": {"s": "a]b]c"}}
+{"cmd": "grow", "args": {"s": "aboth"}}
+{"cmd": "grow", "args": {"s": "[["}}
+{"cmd": "grow", "args": {"s": "dfltb"}}
+{"cmd": "grow", "args": {"s": "هاني"}}
+{"cmd": "grow", "args": {"s": "abb"}}
+{"cmd": "grow", "args": {"s": "a["}}
+{"cmd": "grow", "args": {"s": "aboth"}}
+{"cmd": "grow", "args": {"s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+{"cmd": "grow", "args": {"s": "sb"}}
+{"cmd": "grow", "args": {"s": "a=b=c"}}
+{"cmd": "grow", "args": {"s": "=="}}
+{"cmd": "grow", "args": {"s": "s"}}
+{"cmd": "grow", "args": {"s": "ss"}}
+{"cmd": "grow", "args": {"s": "]b"}}
+{"cmd": "grow", "args": {"s": "!!"}}
+{"cmd": "grow", "args": {"s": " "}}
+{"cmd": "guarded", "args": {"a": 0, "s": ""}}
+{"cmd": "guarded", "args": {"a": 1, "s": "a"}}
+{"cmd": "guarded", "args": {"a": -1, "s": "dflt"}}
+{"cmd": "guarded", "args": {"a": 2, "s": "adflt"}}
+{"cmd": "guarded", "args": {"a": 3, "s": "dfltb"}}
+{"cmd": "guarded", "args": {"a": 7, "s": "adfltb"}}
+{"cmd": "guarded", "args": {"a": 10, "s": "dfltdflt"}}
+{"cmd": "guarded", "args": {"a": -10, "s": "adfltbdfltc"}}
+{"cmd": "guarded", "args": {"a": 100, "s": "both"}}
+{"cmd": "guarded", "args": {"a": 2147483648, "s": "aboth"}}
+{"cmd": "guarded", "args": {"a": -2147483648, "s": "bothb"}}
+{"cmd": "guarded", "args": {"a": 9223372036854775808, "s": "abothb"}}
+{"cmd": "guarded", "args": {"a": -1, "s": "a=b"}}
+{"cmd": "guarded", "args": {"a": 5, "s": "ax"}}
+{"cmd": "guarded", "args": {"a": 7, "s": "bothb"}}
+{"cmd": "guarded", "args": {"a": 2147483648, "s": "dfltb"}}
+{"cmd": "guarded", "args": {"a": -10, "s": "a[b[c"}}
+{"cmd": "guarded", "args": {"a": 4, "s": "é"}}
+{"cmd": "guarded", "args": {"a": 10, "s": "[["}}
+{"cmd": "guarded", "args": {"a": 0, "s": "abb"}}
+{"cmd": "guarded", "args": {"a": -10, "s": "a=b=c"}}
+{"cmd": "guarded", "args": {"a": 1, "s": "["}}
+{"cmd": "guarded", "args": {"a": 2147483648, "s": "a]b]c"}}
+{"cmd": "guarded", "args": {"a": 1, "s": "=="}}
+{"cmd": "guarded", "args": {"a": 5, "s": "!b"}}
+{"cmd": "guarded", "args": {"a": -2147483648, "s": "-1"}}
+{"cmd": "guarded", "args": {"a": 4, "s": "as"}}
+{"cmd": "guarded", "args": {"a": 1, "s": "ss"}}
+{"cmd": "guarded", "args": {"a": 0, "s": "bb"}}
+{"cmd": "guarded", "args": {"a": 1, "s": "a[b"}}
+{"cmd": "guarded", "args": {"a": 7, "s": "a b"}}
+{"cmd": "guarded", "args": {"a": 0, "s": "as"}}
+{"cmd": "guarded", "args": {"a": 100, "s": "asb"}}
+{"cmd": "guarded", "args": {"a": 5, "s": "a"}}
+{"cmd": "guarded", "args": {"a": 4, "s": "=b"}}
+{"cmd": "guarded", "args": {"a": -10, "s": "a["}}
+{"cmd": "guarded", "args": {"a": -1, "s": "a["}}
+{"cmd": "guarded", "args": {"a": 4, "s": "a!b"}}
+{"cmd": "guarded", "args": {"a": 1, "s": "abothbbothc"}}
+{"cmd": "guarded", "args": {"a": 2, "s": "bb"}}
+{"cmd": "ints", "args": {"a": 7, "b": 0}}
+{"cmd": "ints", "args": {"a": -7, "b": 2}}
+{"cmd": "ints", "args": {"a": 7, "b": -2}}
+{"cmd": "ints", "args": {"a": -7, "b": -2}}
+{"cmd": "ints", "args": {"a": -6, "b": 3}}
+{"cmd": "ints", "args": {"a": 0, "b": -5}}
+{"cmd": "ints", "args": {"a": 522194440706576253345876355358312191289982124523691890192116741641976953985778728424413405967498779170445053357219631418993786719092896803631618043925682638972978488271854999170180795067191859157214035005927973113188159419698856372836167342172293308748403954352901852035642024370059304557233988891799014503343469488440893892973452815095130470299789726716411734651513348221529512507986199933857107770846917779942645743159118957217248367043905936319748237550094520674504208530837546834166925275516486044134775384991808184705966507606898412918594045916828375610659246423184062775112999150206172392431297837246097308511903252956622805412865917690043804311051417135098849101156584508839003337597742539960818209685142687562392007453579567729991395256699805775897135553415567045292136442139895777424891477161767258532611634530697452993846501061481697843891439474220308003706472837459911525285821188577408160690315522951458068463354171428220365223949985950890732881736611925133626529949897998045399734600887312408859224933727829625089164535236559716582775403784110923285873186648442456409760158728501220463308455437074192539205964902261490928669488824051563042951500651206733594863336608245755565801460390869016718045121902354170201577095168, "b": 1}}
+{"cmd": "ints", "args": {"a": 522194440706576253345876355358312191289982124523691890192116741641976953985778728424413405967498779170445053357219631418993786719092896803631618043925682638972978488271854999170180795067191859157214035005927973113188159419698856372836167342172293308748403954352901852035642024370059304557233988891799014503343469488440893892973452815095130470299789726716411734651513348221529512507986199933857107770846917779942645743159118957217248367043905936319748237550094520674504208530837546834166925275516486044134775384991808184705966507606898412918594045916828375610659246423184062775112999150206172392431297837246097308511903252956622805412865917690043804311051417135098849101156584508839003337597742539960818209685142687562392007453579567729991395256699805775897135553415567045292136442139895777424891477161767258532611634530697452993846501061481697843891439474220308003706472837459911525285821188577408160690315522951458068463354171428220365223949985950890732881736611925133626529949897998045399734600887312408859224933727829625089164535236559716582775403784110923285873186648442456409760158728501220463308455437074192539205964902261490928669488824051563042951500651206733594863336608245755565801460390869016718045121902354170201577095168, "b": 2}}
+{"cmd": "ints", "args": {"a": 522194440706576253345876355358312191289982124523691890192116741641976953985778728424413405967498779170445053357219631418993786719092896803631618043925682638972978488271854999170180795067191859157214035005927973113188159419698856372836167342172293308748403954352901852035642024370059304557233988891799014503343469488440893892973452815095130470299789726716411734651513348221529512507986199933857107770846917779942645743159118957217248367043905936319748237550094520674504208530837546834166925275516486044134775384991808184705966507606898412918594045916828375610659246423184062775112999150206172392431297837246097308511903252956622805412865917690043804311051417135098849101156584508839003337597742539960818209685142687562392007453579567729991395256699805775897135553415567045292136442139895777424891477161767258532611634530697452993846501061481697843891439474220308003706472837459911525285821188577408160690315522951458068463354171428220365223949985950890732881736611925133626529949897998045399734600887312408859224933727829625089164535236559716582775403784110923285873186648442456409760158728501220463308455437074192539205964902261490928669488824051563042951500651206733594863336608245755565801460390869016718045121902354170201577095168, "b": 522194440706576253345876355358312191289982124523691890192116741641976953985778728424413405967498779170445053357219631418993786719092896803631618043925682638972978488271854999170180795067191859157214035005927973113188159419698856372836167342172293308748403954352901852035642024370059304557233988891799014503343469488440893892973452815095130470299789726716411734651513348221529512507986199933857107770846917779942645743159118957217248367043905936319748237550094520674504208530837546834166925275516486044134775384991808184705966507606898412918594045916828375610659246423184062775112999150206172392431297837246097308511903252956622805412865917690043804311051417135098849101156584508839003337597742539960818209685142687562392007453579567729991395256699805775897135553415567045292136442139895777424891477161767258532611634530697452993846501061481697843891439474220308003706472837459911525285821188577408160690315522951458068463354171428220365223949985950890732881736611925133626529949897998045399734600887312408859224933727829625089164535236559716582775403784110923285873186648442456409760158728501220463308455437074192539205964902261490928669488824051563042951500651206733594863336608245755565801460390869016718045121902354170201577095168}}
+{"cmd": "ints", "args": {"a": -522194440706576253345876355358312191289982124523691890192116741641976953985778728424413405967498779170445053357219631418993786719092896803631618043925682638972978488271854999170180795067191859157214035005927973113188159419698856372836167342172293308748403954352901852035642024370059304557233988891799014503343469488440893892973452815095130470299789726716411734651513348221529512507986199933857107770846917779942645743159118957217248367043905936319748237550094520674504208530837546834166925275516486044134775384991808184705966507606898412918594045916828375610659246423184062775112999150206172392431297837246097308511903252956622805412865917690043804311051417135098849101156584508839003337597742539960818209685142687562392007453579567729991395256699805775897135553415567045292136442139895777424891477161767258532611634530697452993846501061481697843891439474220308003706472837459911525285821188577408160690315522951458068463354171428220365223949985950890732881736611925133626529949897998045399734600887312408859224933727829625089164535236559716582775403784110923285873186648442456409760158728501220463308455437074192539205964902261490928669488824051563042951500651206733594863336608245755565801460390869016718045121902354170201577095168, "b": -1}}
+{"cmd": "ints", "args": {"a": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336, "b": 1}}
+{"cmd": "ints", "args": {"a": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190335, "b": 1}}
+{"cmd": "ints", "args": {"a": 1114111, "b": 55296}}
+{"cmd": "ints", "args": {"a": 55295, "b": 57344}}
+{"cmd": "ints", "args": {"a": 57343, "b": 1114112}}
+{"cmd": "ints", "args": {"a": 128512, "b": 65281}}
+{"cmd": "ints", "args": {"a": true, "b": 1}}
+{"cmd": "ints", "args": {"a": "1", "b": 1}}
+{"cmd": "ints", "args": {"a": 1}}
+{"cmd": "ints", "args": {"a": 1, "b": 2, "c": 3}}
+{"cmd": "ints", "args": {"a": null, "b": 2}}
+{"cmd": "str_info", "args": {"s": " \t x \n\r"}}
+{"cmd": "str_info", "args": {"s": " x "}}
+{"cmd": "str_info", "args": {"s": "İIßZ"}}
+{"cmd": "str_info", "args": {"s": "Ａa"}}
+{"cmd": "str_info", "args": {"s": "007"}}
+{"cmd": "str_info", "args": {"s": "-0"}}
+{"cmd": "str_info", "args": {"s": "+5"}}
+{"cmd": "str_info", "args": {"s": " 5"}}
+{"cmd": "str_info", "args": {"s": "5_0"}}
+{"cmd": "str_info", "args": {"s": "٣"}}
+{"cmd": "str_info", "args": {"s": "-"}}
+{"cmd": "str_info", "args": {"s": ""}}
+{"cmd": "str_info", "args": {"s": "--1"}}
+{"cmd": "str_info", "args": {"s": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"}}
+{"cmd": "str_info", "args": {"s": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"}}
+{"cmd": "str_info", "args": {"s": "-99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999"}}
+{"cmd": "str_info", "args": {"s": "a😀b"}}
+{"cmd": "str_info", "args": {"s": "هاني"}}
+{"cmd": "str_info", "args": {"s": "A\u0000B"}}
+{"cmd": "str_info", "args": {"s": " \u001f\"\\/"}}
+{"cmd": "str_info", "args": {"s": "é"}}
+{"cmd": "str2", "args": {"a": "a😀b😀c", "b": "😀"}}
+{"cmd": "str2", "args": {"a": "", "b": ""}}
+{"cmd": "str2", "args": {"a": "abc", "b": ""}}
+{"cmd": "str2", "args": {"a": "😀", "b": "！"}}
+{"cmd": "str2", "args": {"a": "！", "b": "😀"}}
+{"cmd": "str2", "args": {"a": "aXbXc", "b": "X"}}
+{"cmd": "str2", "args": {"a": "XX", "b": "X"}}
+{"cmd": "str2", "args": {"a": "aaa", "b": "aa"}}
+{"cmd": "str2", "args": {"a": "abc", "b": "abcd"}}
+{"cmd": "str2", "args": {"a": "ab", "b": "ab"}}
+{"cmd": "str2", "args": {"a": "퟿", "b": ""}}
+{"cmd": "str2", "args": {"a": "z", "b": "é"}}
+{"cmd": "str2", "args": {"a": "a,b,,c", "b": ","}}
+{"cmd": "str2", "args": {"a": ",", "b": ","}}
+{"cmd": "str_slice", "args": {"s": "a😀b", "i": 1, "j": 2}}
+{"cmd": "str_slice", "args": {"s": "abc", "i": -5, "j": 100}}
+{"cmd": "str_slice", "args": {"s": "abc", "i": 2, "j": 1}}
+{"cmd": "str_slice", "args": {"s": "abc", "i": 3, "j": 3}}
+{"cmd": "str_slice", "args": {"s": "", "i": 0, "j": 0}}
+{"cmd": "str_slice", "args": {"s": "😀😀", "i": 1, "j": 5}}
+{"cmd": "str_slice", "args": {"s": "abc", "i": 0, "j": -1}}
+{"cmd": "lists", "args": {"xs": ["😀", "！", "a"], "i": 1, "x": ","}}
+{"cmd": "lists", "args": {"xs": ["b", "a", "b", "a"], "i": -1, "x": "a"}}
+{"cmd": "lists", "args": {"xs": [], "i": 0, "x": ""}}
+{"cmd": "lists", "args": {"xs": ["x"], "i": 100, "x": "y"}}
+{"cmd": "lists", "args": {"xs": ["a", "A", "é", "e"], "i": 2, "x": ""}}
+{"cmd": "lists", "args": {"xs": ["퟿", "", "𐀀", "￿"], "i": 2, "x": "-"}}
+{"cmd": "int_list", "args": {"xs": [3, -1, 1000000000000000000000000000000, 2, -1000000000000000000000000000000]}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": [522194440706576253345876355358312191289982124523691890192116741641976953985778728424413405967498779170445053357219631418993786719092896803631618043925682638972978488271854999170180795067191859157214035005927973113188159419698856372836167342172293308748403954352901852035642024370059304557233988891799014503343469488440893892973452815095130470299789726716411734651513348221529512507986199933857107770846917779942645743159118957217248367043905936319748237550094520674504208530837546834166925275516486044134775384991808184705966507606898412918594045916828375610659246423184062775112999150206172392431297837246097308511903252956622805412865917690043804311051417135098849101156584508839003337597742539960818209685142687562392007453579567729991395256699805775897135553415567045292136442139895777424891477161767258532611634530697452993846501061481697843891439474220308003706472837459911525285821188577408160690315522951458068463354171428220365223949985950890732881736611925133626529949897998045399734600887312408859224933727829625089164535236559716582775403784110923285873186648442456409760158728501220463308455437074192539205964902261490928669488824051563042951500651206733594863336608245755565801460390869016718045121902354170201577095168, 522194440706576253345876355358312191289982124523691890192116741641976953985778728424413405967498779170445053357219631418993786719092896803631618043925682638972978488271854999170180795067191859157214035005927973113188159419698856372836167342172293308748403954352901852035642024370059304557233988891799014503343469488440893892973452815095130470299789726716411734651513348221529512507986199933857107770846917779942645743159118957217248367043905936319748237550094520674504208530837546834166925275516486044134775384991808184705966507606898412918594045916828375610659246423184062775112999150206172392431297837246097308511903252956622805412865917690043804311051417135098849101156584508839003337597742539960818209685142687562392007453579567729991395256699805775897135553415567045292136442139895777424891477161767258532611634530697452993846501061481697843891439474220308003706472837459911525285821188577408160690315522951458068463354171428220365223949985950890732881736611925133626529949897998045399734600887312408859224933727829625089164535236559716582775403784110923285873186648442456409760158728501220463308455437074192539205964902261490928669488824051563042951500651206733594863336608245755565801460390869016718045121902354170201577095168]}}
+{"cmd": "maps", "args": {"m": {"😀": 1, "！": 2, "a": 3}, "k": "a", "v": 9}}
+{"cmd": "maps", "args": {"m": {}, "k": "", "v": 0}}
+{"cmd": "maps", "args": {"m": {"": 5}, "k": "", "v": 6}}
+{"cmd": "maps", "args": {"m": {"k": null}, "k": "k", "v": 1}}
+{"cmd": "opts", "args": {"a": null, "b": null}}
+{"cmd": "opts", "args": {"a": "", "b": 0}}
+{"cmd": "opts", "args": {"a": "x", "b": null}}
+{"cmd": "comps", "args": {"xs": ["", "ab", "abc", "b", "aaaaa"], "ps": [{"a": 2, "b": null}, {"a": 1, "b": "z"}, {"a": 1, "b": null}, {"a": 0, "b": "😀"}, {"a": 0, "b": "！"}]}}
+{"cmd": "comps", "args": {"xs": [], "ps": []}}
+{"cmd": "recs", "args": {"p": {"a": 1, "b": null}}}
+{"cmd": "recs", "args": {"p": {"b": "q", "a": -1}}}
+{"cmd": "recs", "args": {"p": {"a": 1}}}
+{"cmd": "recs", "args": {"p": {"a": 1, "b": null, "c": 0}}}
+{"cmd": "recs", "args": {"p": [1, null]}}
+{"cmd": "optlist", "args": {"xs": [null, 1, null]}}
+{"cmd": "optlist", "args": {"xs": [null, "x"]}}
+{"cmd": "nested", "args": {"m": {"b": [], "a": [{"a": 1, "b": null}, {"a": 2, "b": "x"}]}}}
+{"cmd": "nested", "args": {"m": {"a": [{"a": "x", "b": null}]}}}
+{"cmd": "guarded", "args": {"a": -1, "s": ""}}
+{"cmd": "guarded", "args": {"a": 1, "s": ""}}
+{"cmd": "guarded", "args": {"a": 0, "s": "ok"}}
+{"cmd": "blowup", "args": {"n": 2}}
+{"cmd": "blowup", "args": {"n": 1}}
+{"cmd": "blowup", "args": {"n": -1}}
+{"cmd": "blowup", "args": {"n": 0}}
+{"cmd": "grow", "args": {"s": "ab"}}
+{"cmd": "grow", "args": {"s": ""}}
+{"cmd": "upgrade", "args": {"o": {"name": "", "qty": -5}}}
+{"cmd": "upgrade", "args": {"o": {"name": "n", "qty": 5, "note": null}}}
+{oops
+[]
+7
+null
+"cmd"
+{"cmd":5}
+{"cmd":"get_state","args":null}
+{"cmd":"get_state","args":[]}
+{"cmd":"get_state","extra":1}
+{"cmd":"get_state"}
+{"args":{}}
+{"cmd":"nope"}
+{"cmd":"@nope"}
+{"cmd":""}
+{"cmd":"str_info","args":{"s":"\ud800"}}
+{"cmd":"str_info","args":{"s":"\ud83d\ude00"}}
+{"cmd":"str_info","args":{"s":"\ude00\ud83d"}}
+{"cmd":"str_info","args":{"s":"a","s":"b"}}
+﻿{"cmd":"get_state"}
+{"cmd":"str_info","args":{"s":"�"}}
+{"cmd":"str_info","args":{"s":"é"}}
+   
+	
+
+{"cmd":"get_state"}
+{"cmd":"get_state"}
+  {"cmd" : "get_state" , "args" : { } }  
+{"cmd":"ints","args":{"a":1.0,"b":2}}
+{"cmd":"ints","args":{"a":1e2,"b":2}}
+{"cmd":"ints","args":{"a":-0,"b":2}}
+{"cmd":"ints","args":{"a":01,"b":2}}
+{"cmd":"ints","args":{"a":NaN,"b":1}}
+{"cmd":"ints","args":{"a":Infinity,"b":1}}
+{"cmd":"ints","args":{"a":99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999,"b":1}}
+{"cmd":"ints","args":{"a":1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190335,"b":0}}
+{"cmd":"ints","args":{"a":-1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336,"b":0}}
+{"cmd":"maps","args":{"m":{"\ud800":1},"k":"a","v":1}}
+{"cmd":"nested","args":{"m":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}}
+{"cmd":"nested","args":{"m":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}}
+{"cmd":"nested","args":{"m":{"a":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}}}
+{"cmd":"nested","args":{"m":{"a":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}}}
+{"cmd":"get_state","args":{}}{"cmd":"get_state"}
+{"cmd":"get_state","args":{}} x
+{'cmd':'get_state'}
+{"cmd":"get_state",}
+{"cmd": "put_item", "args": {"item": {"name": "i0", "qty": 1, "note": null}}}
+{"cmd": "put_item", "args": {"item": {"name": "i1", "qty": 2, "note": "n"}}}
+{"cmd": "put_item", "args": {"item": {"name": "i2", "qty": 3, "note": null}}}
+{"cmd": "put_item", "args": {"item": {"name": "i3", "qty": 4, "note": "n"}}}
+{"cmd": "put_item", "args": {"item": {"name": "i4", "qty": 5, "note": null}}}
+{"cmd": "put_item", "args": {"item": {"name": "i5", "qty": 6, "note": "n"}}}
+{"cmd": "put_item", "args": {"item": {"name": "bad", "qty": -1, "note": null}}}
+{"cmd": "put_item", "args": {"item": {"name": "x", "qty": 1}}}
+{"cmd": "put_item", "args": {"item": {"name": "x", "qty": 1, "note": null, "extra": 1}}}
+{"cmd": "key_item", "args": {"k": "😀", "item": {"name": "m1", "qty": 1, "note": null}}}
+{"cmd": "key_item", "args": {"k": "a", "item": {"name": "m2", "qty": 2, "note": null}}}
+{"cmd": "key_item", "args": {"k": "a", "item": {"name": "m3", "qty": 3, "note": null}}}
+{"cmd": "note", "args": {"s": "first"}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "@status", "args": {"today": "2027-03-15"}}
+{"cmd": "@status", "args": {"today": "2028-02-29"}}
+{"cmd": "@status", "args": {"today": "2026-02-30"}}
+{"cmd": "@status", "args": {"today": "2026-2-3"}}
+{"cmd": "@status", "args": {"today": "0000-01-01"}}
+{"cmd": "@status", "args": {"today": "2024-02-29"}}
+{"cmd": "@status", "args": {"today": "2025-02-29"}}
+{"cmd": "@status", "args": {"today": 20261201}}
+{"cmd": "@status", "args": {}}
+{"cmd": "@status", "args": {"today": "2026-12-01", "extra": 1}}
+{"cmd": "@status", "args": {"today": "9999-12-31"}}
+{"cmd": "@status", "args": {"today": "0001-01-01"}}
+{"cmd": "@verify", "args": {}}
+{"cmd": "@corrupt_derived", "args": {"name": "total", "value": 999}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "@corrupt_derived", "args": {"name": "names", "value": ["zz"]}}
+{"cmd": "note", "args": {"s": "second"}}
+{"cmd": "@verify", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "@corrupt_derived", "args": {"name": "nope", "value": 1}}
+{"cmd": "@corrupt_derived", "args": {"name": "total", "value": "x"}}
+{"cmd": "@corrupt_derived", "args": {"name": "items", "value": []}}
+{"cmd": "@verify", "args": {"x": 1}}
+{"cmd": "@reset", "args": {"x": 1}}
+{"cmd": "@snapshot", "args": {"x": 1}}
+{"cmd": "@load", "args": {"snapshot": {"expression": {"sorted_strs": "fast"}, "genome": "kitchen", "hash": "f363a75bf7ea66c257df1e27c81b5939715efe9bac21213926ca647680df10b3", "nawa": 0, "quarantine": [], "schemas": {"Item": 2}, "truth": {"items": [{"name": "a=b=c", "qty": 3, "note": "a["}, {"name": "]", "qty": 4, "note": null}, {"name": "a[b", "qty": 5, "note": "a]b"}, {"name": "😀", "qty": 9223372036854775808, "note": "ax"}, {"name": "a[b[c", "qty": 100, "note": "aa"}], "by_key": {"": {"name": "ax", "qty": 4, "note": null}, "a": {"name": "m3", "qty": 3, "note": null}, "dflt": {"name": "a=b=c", "qty": 7, "note": "s"}, "adflt": {"name": "-1", "qty": 6, "note": null}, "dfltb": {"name": "7", "qty": 1, "note": null}, "adfltb": {"name": "==", "qty": 9223372036854775808, "note": "a=b=c"}, "dfltdflt": {"name": "as", "qty": 6, "note": "adflt"}, "adfltbdfltc": {"name": "bothboth", "qty": 100, "note": "asbsc"}, "both": {"name": "é", "qty": 0, "note": "aa"}, "aboth": {"name": "xb", "qty": 5, "note": null}, "bothb": {"name": "a", "qty": 100, "note": "s"}, "abothb": {"name": "a=", "qty": 4, "note": "a="}, "abbbc": {"name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "qty": 1, "note": null}, "abb": {"name": "==", "qty": 100, "note": "a["}, "as": {"name": "aa", "qty": 9223372036854775808, "note": "هاني"}, "[[": {"name": "axb", "qty": 2147483648, "note": null}, "]]": {"name": "aab", "qty": 100, "note": "a[b[c"}, "asb": {"name": "!!", "qty": 100, "note": "b"}, " ": {"name": "a]b]c", "qty": 2147483648, "note": "ax"}, "aabac": {"name": "😀", "qty": 10, "note": "a]b"}, "a!": {"name": "abothbbothc", "qty": 7, "note": "bb"}, "a=b=c": {"name": "aboth", "qty": 100000000000000000000, "note": "A"}, "x": {"name": "x", "qty": 3, "note": "dfltb"}, "aa": {"name": "ax", "qty": 6, "note": null}, "s": {"name": "a=b", "qty": 6, "note": "bothb"}, "هاني": {"name": "[b", "qty": 2147483648, "note": ""}, "A": {"name": "😀", "qty": 7, "note": "abbbc"}, "a=": {"name": "a=", "qty": 4, "note": "!b"}, "a]": {"name": "sb", "qty": 3, "note": ""}, "bothboth": {"name": "a[", "qty": 4, "note": "z"}, "-1": {"name": "！", "qty": 4, "note": "é"}, "ax": {"name": "x", "qty": 100000000000000000000, "note": null}, "😀": {"name": "m1", "qty": 1, "note": null}}, "counter": 5, "notes": ["", "a", "dflt", "adflt", "dfltb", "adfltb", "dfltdflt", "adfltbdfltc", "both", "aboth", "bothb", "abothb", "هاني", "xb", "0", "aab", "[b", "=b", "sb", "sb", "[b", "both", "!!", "=", "z", "abothbbothc", "]]", "s", "aab", "b", "a!b", "adflt", "xx", "a]b]c", "aboth", "a!", "a[", "！", "!!", "]b", "first"]}}}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "@reset", "args": {}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "@load", "args": {"snapshot": {"expression": {"sorted_strs": "fast"}, "genome": "kitchen", "hash": "f363a75bf7ea66c257df1e27c81b5939715efe9bac21213926ca647680df10b3", "nawa": 0, "quarantine": [{"key": null, "reason": "check", "record": {"name": "", "qty": 2}, "schema": "Item", "var": "items", "version": 1}, {"key": null, "reason": "malformed", "record": {"junk": 1}, "schema": "Item", "var": "items", "version": 1}, {"key": null, "reason": "check", "record": {"name": "c", "qty": -3}, "schema": "Item", "var": "items", "version": 1}, {"key": null, "reason": "malformed", "record": null, "schema": "Item", "var": "items", "version": 1}, {"key": null, "reason": "malformed", "record": {"name": "d", "qty": 4, "note": null}, "schema": "Item", "var": "items", "version": 1}, {"key": null, "reason": "malformed", "record": {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "schema": "Item", "var": "items", "version": 1}, {"key": null, "reason": "malformed", "record": "x", "schema": "Item", "var": "items", "version": 1}, {"key": "a", "reason": "malformed", "record": [1], "schema": "Item", "var": "by_key", "version": 1}, {"key": "！", "reason": "check", "record": {"name": "", "qty": 1}, "schema": "Item", "var": "by_key", "version": 1}], "schemas": {"Item": 2}, "truth": {"items": [{"name": "a", "qty": 1, "note": null}, {"name": "f", "qty": 0, "note": null}], "by_key": {"b": {"name": "k2", "qty": 7, "note": null}, "😀": {"name": "k1", "qty": 1, "note": null}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "@load", "args": {"snapshot": {"expression": {"sorted_strs": "fast"}, "genome": "kitchen", "hash": "f363a75bf7ea66c257df1e27c81b5939715efe9bac21213926ca647680df10b3", "nawa": 0, "quarantine": [{"key": null, "reason": "check", "record": {"name": "back", "qty": 5}, "schema": "Item", "var": "items", "version": 1}, {"key": "b", "reason": "check", "record": {"name": "dup", "qty": 5, "note": null}, "schema": "Item", "var": "by_key", "version": 2}, {"key": "new", "reason": "malformed", "record": {"name": "fresh", "qty": 5, "note": "ok"}, "schema": "Item", "var": "by_key", "version": 2}, {"key": null, "reason": "x", "record": {"name": "nokey", "qty": 5, "note": null}, "schema": "Item", "var": "by_key", "version": 2}, {"key": null, "reason": "still", "record": {"name": "", "qty": 5}, "schema": "Item", "var": "items", "version": 1}], "schemas": {"Item": 2}, "truth": {"items": [{"name": "a", "qty": 1, "note": null}, {"name": "f", "qty": 0, "note": null}], "by_key": {"b": {"name": "k2", "qty": 7, "note": null}, "😀": {"name": "k1", "qty": 1, "note": null}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 3}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 0}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": "1"}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": true}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "other", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 1, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": false, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": "0", "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": []}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": "x", "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": {}, "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": [], "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"], "extra": 1}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}, "quarantine": {}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}, "quarantine": [{"key": null}]}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}, "quarantine": [{"key": 5, "reason": "r", "record": {}, "schema": "Item", "var": "items", "version": 1}]}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}, "quarantine": [{"key": null, "reason": "r", "record": {}, "schema": "Item", "var": "counter", "version": 1}]}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}, "quarantine": [{"key": null, "reason": "r", "record": {}, "schema": "Item", "var": "items", "version": 3}]}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}, "quarantine": [{"key": null, "reason": "r", "record": {}, "schema": "Nope", "var": "items", "version": 1}]}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Other": 9, "Item": 2}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}}}
+{"cmd": "@load", "args": {"snapshot": [{"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}]}}
+{"cmd": "@load", "args": {"snapshot": null}}
+{"cmd": "@load", "args": {}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1}, "truth": {"items": [{"name": "a", "qty": 1}, {"name": "", "qty": 2}, {"junk": 1}, {"name": "c", "qty": -3}, null, {"name": "d", "qty": 4, "note": null}, {"name": "e", "qty": 1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190336}, "x", {"name": "f", "qty": 0}], "by_key": {"😀": {"name": "k1", "qty": 1}, "！": {"name": "", "qty": 1}, "a": [1], "b": {"name": "k2", "qty": 7}}, "counter": 41, "notes": ["n"]}}, "x": 1}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "int_list", "args": {"xs": [1044388881413152506691752710716624382579964249047383780384233483283953907971557456848826811934997558340890106714439262837987573438185793607263236087851365277945956976543709998340361590134383718314428070011855946226376318839397712745672334684344586617496807908705803704071284048740118609114467977783598029006686938976881787785946905630190260940599579453432823469303026696443059025015972399867714215541693835559885291486318237914434496734087811872639496475100189041349008417061675093668333850551032972088269550769983616369411933015213796825837188091833656751221318492846368125550225998300412344784862595674492194617023806505913245610825731835380087608622102834270197698202313169017678006675195485079921636419370285375124784014907159135459982790513399611551794271106831134090584272884279791554849782954323534517065223269061394905987693002122963395687782878948440616007412945674919823050571642377154816321380631045902916136926708342856440730447899971901781465763473223850267253059899795996090799469201774624817718449867455659250178329070473119433165550807568221846571746373296884912819520317457002440926616910874148385078411929804522981857338977648103126085903001302413467189726673216491511131602920781738033436090243804708340403154190335, 1, -1]}}
+{"cmd":"str_info","args":{"s":"\ud800","s":"b"}}
+{"cmd":"ints","args":{"a":1.5,"a":1,"b":2}}
+{"cmd":"get_state","args":{},"args":{}}
+{"cmd":"nested","args":{"m":{"a":[],"a":[]}}}
+{"cmd":"get_state","cmd":"get_state"}
+{"cmd":"nested","args":{"m":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[1]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}}
+{"cmd":"nested","args":{"m":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[1]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}}
+{"cmd":"get_state"}
+{"cmd":"get_state"}
+
+ 
+{"cmd": "str_info", "args": {"s": "12\n"}}
+{"cmd": "str_info", "args": {"s": "\n12"}}
+{"cmd": "str_info", "args": {"s": "12 "}}
+{"cmd": "str_info", "args": {"s": "٢٠"}}
+{"cmd": "@status", "args": {"today": "2026-12-01\n"}}
+{"cmd": "@status", "args": {"today": "٢٠٢٦-١٢-٠١"}}
+{"cmd": "@status", "args": {"today": "２026-12-01"}}
+{"cmd": "@status", "args": {"today": " 2026-12-01"}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 2}, "truth": {"items": [], "by_key": {}, "counter": 0, "notes": []}, "quarantine": [{"key": "k", "reason": "r", "record": {"name": "back", "qty": 5}, "schema": "Item", "var": "items", "version": 1}]}}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 2}, "truth": {"items": [], "by_key": {}, "counter": 0, "notes": []}, "quarantine": [{"key": null, "reason": "r", "record": {"name": "back", "qty": 5}, "schema": "Item", "var": "by_key", "version": 1}]}}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 1000000000000000000000000000000}, "truth": {"items": [], "by_key": {}, "counter": 0, "notes": []}}}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 1000000000000000000000000000000, "genome": "kitchen", "schemas": {"Item": 2}, "truth": {"items": [], "by_key": {}, "counter": 0, "notes": []}}}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "@load", "args": {"snapshot": {"nawa": 0, "genome": "kitchen", "schemas": {"Item": 2}, "truth": {"items": [], "by_key": {}, "counter": 0, "notes": []}, "quarantine": [{"key": null, "reason": "r", "record": {"name": "back", "qty": 5}, "schema": "Item", "var": "items", "version": 1000000000000000000000000000000}]}}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd":"@load","args":{"snapshot":{"nawa":0,"genome":"kitchen","schemas":{"Item":2088777762826305013383505421433248765159928498094767560768466966567907815943114913697653623869995116681780213428878525675975146876371587214526472175702730555891913953087419996680723180268767436628856140023711892452752637678795425491344669368689173234993615817411607408142568097480237218228935955567196058013373877953763575571893811260380521881199158906865646938606053392886118050031944799735428431083387671119770582972636475828868993468175623745278992950200378082698016834123350187336667701102065944176539101539967232738823866030427593651674376183667313502442636985692736251100451996600824689569725191348984389234047613011826491221651463670760175217244205668540395396404626338035356013350390970159843272838740570750249568029814318270919965581026799223103588542213662268181168545768559583109699565908647069034130446538122789811975386004245926791375565757896881232014825891349839646101143284754309632642761262091805832273853416685712881460895799943803562931526946447700534506119799591992181598938403549249635436899734911318500356658140946238866331101615136443693143492746593769825639040634914004881853233821748296770156823859609045963714677955296206252171806002604826934379453346432983022263205841563476066872180487609416680806308380672},"truth":{"items":[],"by_key":{},"counter":0,"notes":[]}}}}

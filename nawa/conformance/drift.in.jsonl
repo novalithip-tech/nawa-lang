@@ -1,0 +1,152 @@
+{"cmd": "lists", "args": {"xs": ["b", "a"], "i": 0, "x": "-"}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "lists", "args": {"xs": ["a", "é"], "i": 0, "x": "-"}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "lists", "args": {"xs": ["！", "😀"], "i": 0, "x": "-"}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "lists", "args": {"xs": ["😀", "！"], "i": 0, "x": "-"}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "lists", "args": {"xs": ["😀", "！", "a"], "i": 0, "x": "-"}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "lists", "args": {"xs": ["z", "a"], "i": 0, "x": "-"}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "put_item", "args": {"item": {"name": "😀", "qty": 1, "note": null}}}
+{"cmd": "put_item", "args": {"item": {"name": "！", "qty": 1, "note": null}}}
+{"cmd": "put_item", "args": {"item": {"name": "m", "qty": 1, "note": null}}}
+{"cmd": "note", "args": {"s": "x"}}
+{"cmd": "@snapshot", "args": {}}
+{"cmd": "@reset", "args": {}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "@load", "args": {"snapshot": {"expression": {"sorted_strs": "slow"}, "genome": "kitchen", "hash": "f363a75bf7ea66c257df1e27c81b5939715efe9bac21213926ca647680df10b3", "nawa": 0, "quarantine": [], "schemas": {"Item": 2}, "truth": {"items": [{"name": "😀", "qty": 1, "note": null}, {"name": "！", "qty": 1, "note": null}, {"name": "m", "qty": 1, "note": null}], "by_key": {}, "counter": 3, "notes": ["x"]}}}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "lists", "args": {"xs": ["！", "😀"], "i": 0, "x": "-"}}
+{"cmd": "@load", "args": {"snapshot": {"expression": {"sorted_strs": "slow"}, "genome": "kitchen", "hash": "other", "nawa": 0, "quarantine": [], "schemas": {"Item": 2}, "truth": {"items": [{"name": "😀", "qty": 1, "note": null}, {"name": "！", "qty": 1, "note": null}, {"name": "m", "qty": 1, "note": null}], "by_key": {}, "counter": 3, "notes": ["x"]}}}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "@load", "args": {"snapshot": {"expression": {"sorted_strs": "nope"}, "genome": "kitchen", "hash": "f363a75bf7ea66c257df1e27c81b5939715efe9bac21213926ca647680df10b3", "nawa": 0, "quarantine": [], "schemas": {"Item": 2}, "truth": {"items": [{"name": "😀", "qty": 1, "note": null}, {"name": "！", "qty": 1, "note": null}, {"name": "m", "qty": 1, "note": null}], "by_key": {}, "counter": 3, "notes": ["x"]}}}}
+{"cmd": "@status", "args": {"today": "2026-12-01"}}
+{"cmd": "str_info", "args": {"s": ""}}
+{"cmd": "str_info", "args": {"s": "a"}}
+{"cmd": "str_info", "args": {"s": "dflt"}}
+{"cmd": "str_info", "args": {"s": "adflt"}}
+{"cmd": "str_info", "args": {"s": "dfltb"}}
+{"cmd": "str_info", "args": {"s": "adfltb"}}
+{"cmd": "str2", "args": {"a": "", "b": ""}}
+{"cmd": "str2", "args": {"a": "a", "b": "a"}}
+{"cmd": "str2", "args": {"a": "dflt", "b": "dflt"}}
+{"cmd": "str2", "args": {"a": "adflt", "b": "adflt"}}
+{"cmd": "str2", "args": {"a": "dfltb", "b": "dfltb"}}
+{"cmd": "str2", "args": {"a": "adfltb", "b": "adfltb"}}
+{"cmd": "str_slice", "args": {"i": 0, "j": 0, "s": ""}}
+{"cmd": "str_slice", "args": {"i": 1, "j": 1, "s": "a"}}
+{"cmd": "str_slice", "args": {"i": -1, "j": -1, "s": "dflt"}}
+{"cmd": "str_slice", "args": {"i": 2, "j": 2, "s": "adflt"}}
+{"cmd": "str_slice", "args": {"i": 3, "j": 3, "s": "dfltb"}}
+{"cmd": "str_slice", "args": {"i": 7, "j": 7, "s": "adfltb"}}
+{"cmd": "ints", "args": {"a": 0, "b": 0}}
+{"cmd": "ints", "args": {"a": 1, "b": 1}}
+{"cmd": "ints", "args": {"a": -1, "b": -1}}
+{"cmd": "ints", "args": {"a": 2, "b": 2}}
+{"cmd": "ints", "args": {"a": 3, "b": 3}}
+{"cmd": "ints", "args": {"a": 7, "b": 7}}
+{"cmd": "lists", "args": {"i": 0, "x": "", "xs": []}}
+{"cmd": "lists", "args": {"i": 1, "x": "a", "xs": [""]}}
+{"cmd": "lists", "args": {"i": -1, "x": "dflt", "xs": ["a"]}}
+{"cmd": "lists", "args": {"i": 2, "x": "adflt", "xs": ["dflt"]}}
+{"cmd": "lists", "args": {"i": 3, "x": "dfltb", "xs": ["adflt"]}}
+{"cmd": "lists", "args": {"i": 7, "x": "adfltb", "xs": ["dfltb"]}}
+{"cmd": "int_list", "args": {"xs": []}}
+{"cmd": "int_list", "args": {"xs": [0]}}
+{"cmd": "int_list", "args": {"xs": [1]}}
+{"cmd": "int_list", "args": {"xs": [-1]}}
+{"cmd": "int_list", "args": {"xs": [2]}}
+{"cmd": "int_list", "args": {"xs": [3]}}
+{"cmd": "maps", "args": {"k": "", "m": {}, "v": 0}}
+{"cmd": "maps", "args": {"k": "a", "m": {"": 0}, "v": 1}}
+{"cmd": "maps", "args": {"k": "dflt", "m": {"a": 1}, "v": -1}}
+{"cmd": "maps", "args": {"k": "adflt", "m": {"dflt": -1}, "v": 2}}
+{"cmd": "maps", "args": {"k": "dfltb", "m": {"adflt": 2}, "v": 3}}
+{"cmd": "maps", "args": {"k": "adfltb", "m": {"dfltb": 3}, "v": 7}}
+{"cmd": "opts", "args": {"a": null, "b": null}}
+{"cmd": "opts", "args": {"a": "", "b": 0}}
+{"cmd": "opts", "args": {"a": "a", "b": 1}}
+{"cmd": "opts", "args": {"a": "dflt", "b": -1}}
+{"cmd": "opts", "args": {"a": "adflt", "b": 2}}
+{"cmd": "opts", "args": {"a": "dfltb", "b": 3}}
+{"cmd": "comps", "args": {"ps": [], "xs": []}}
+{"cmd": "comps", "args": {"ps": [{"a": -1, "b": "a b"}], "xs": [""]}}
+{"cmd": "comps", "args": {"ps": [{"a": -10, "b": "axbxc"}], "xs": ["a"]}}
+{"cmd": "comps", "args": {"ps": [{"a": -1, "b": "axbxc"}], "xs": ["dflt"]}}
+{"cmd": "comps", "args": {"ps": [{"a": 5, "b": "asb"}], "xs": ["adflt"]}}
+{"cmd": "comps", "args": {"ps": [{"a": -1, "b": null}], "xs": ["dfltb"]}}
+{"cmd": "recs", "args": {"p": {"a": 10, "b": "-1"}}}
+{"cmd": "recs", "args": {"p": {"a": -2147483648, "b": "asb"}}}
+{"cmd": "recs", "args": {"p": {"a": 9223372036854775808, "b": "aa"}}}
+{"cmd": "recs", "args": {"p": {"a": 5, "b": "["}}}
+{"cmd": "recs", "args": {"p": {"a": -2147483648, "b": "aboth"}}}
+{"cmd": "recs", "args": {"p": {"a": 10, "b": "0"}}}
+{"cmd": "optlist", "args": {"xs": []}}
+{"cmd": "optlist", "args": {"xs": [null]}}
+{"cmd": "optlist", "args": {"xs": [0]}}
+{"cmd": "optlist", "args": {"xs": [1]}}
+{"cmd": "optlist", "args": {"xs": [-1]}}
+{"cmd": "optlist", "args": {"xs": [2]}}
+{"cmd": "nested", "args": {"m": {}}}
+{"cmd": "nested", "args": {"m": {"": []}}}
+{"cmd": "nested", "args": {"m": {"a": [{"a": 100000000000000000000, "b": "z"}]}}}
+{"cmd": "nested", "args": {"m": {"dflt": [{"a": 100000000000000000000, "b": null}]}}}
+{"cmd": "nested", "args": {"m": {"adflt": [{"a": 1, "b": null}]}}}
+{"cmd": "nested", "args": {"m": {"dfltb": [{"a": 2147483648, "b": "a="}]}}}
+{"cmd": "put_item", "args": {"item": {"name": "😀", "note": "ax", "qty": 2147483648}}}
+{"cmd": "put_item", "args": {"item": {"name": "dfltdflt", "note": "abothbbothc", "qty": 9223372036854775808}}}
+{"cmd": "put_item", "args": {"item": {"name": "！", "note": "adfltbdfltc", "qty": 4}}}
+{"cmd": "put_item", "args": {"item": {"name": "a[b", "note": "=b", "qty": 2147483648}}}
+{"cmd": "put_item", "args": {"item": {"name": "a[b[c", "note": null, "qty": 0}}}
+{"cmd": "put_item", "args": {"item": {"name": "a[", "note": null, "qty": 10}}}
+{"cmd": "key_item", "args": {"item": {"name": "a b", "note": "asb", "qty": 10}, "k": ""}}
+{"cmd": "key_item", "args": {"item": {"name": "axbxc", "note": "]b", "qty": 100000000000000000000}, "k": "a"}}
+{"cmd": "key_item", "args": {"item": {"name": "adfltb", "note": "adfltbdfltc", "qty": 7}, "k": "dflt"}}
+{"cmd": "key_item", "args": {"item": {"name": "-1", "note": "a!b", "qty": 5}, "k": "adflt"}}
+{"cmd": "key_item", "args": {"item": {"name": "a", "note": null, "qty": 1}, "k": "dfltb"}}
+{"cmd": "key_item", "args": {"item": {"name": "dfltb", "note": "a]", "qty": 7}, "k": "adfltb"}}
+{"cmd": "note", "args": {"s": ""}}
+{"cmd": "note", "args": {"s": "a"}}
+{"cmd": "note", "args": {"s": "dflt"}}
+{"cmd": "note", "args": {"s": "adflt"}}
+{"cmd": "note", "args": {"s": "dfltb"}}
+{"cmd": "note", "args": {"s": "adfltb"}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "get_state", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "export_old", "args": {}}
+{"cmd": "upgrade", "args": {"o": {"name": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "qty": 2147483648}}}
+{"cmd": "upgrade", "args": {"o": {"name": "dflt", "qty": 7}}}
+{"cmd": "upgrade", "args": {"o": {"name": "dflt", "qty": 9223372036854775808}}}
+{"cmd": "upgrade", "args": {"o": {"name": "[b", "qty": -1}}}
+{"cmd": "upgrade", "args": {"o": {"name": "！", "qty": -1}}}
+{"cmd": "upgrade", "args": {"o": {"name": "s", "qty": -10}}}
+{"cmd": "blowup", "args": {"n": 0}}
+{"cmd": "blowup", "args": {"n": 1}}
+{"cmd": "blowup", "args": {"n": -1}}
+{"cmd": "blowup", "args": {"n": 2}}
+{"cmd": "blowup", "args": {"n": 3}}
+{"cmd": "blowup", "args": {"n": 7}}
+{"cmd": "grow", "args": {"s": ""}}
+{"cmd": "grow", "args": {"s": "a"}}
+{"cmd": "grow", "args": {"s": "dflt"}}
+{"cmd": "grow", "args": {"s": "adflt"}}
+{"cmd": "grow", "args": {"s": "dfltb"}}
+{"cmd": "grow", "args": {"s": "adfltb"}}
+{"cmd": "guarded", "args": {"a": 0, "s": ""}}
+{"cmd": "guarded", "args": {"a": 1, "s": "a"}}
+{"cmd": "guarded", "args": {"a": -1, "s": "dflt"}}
+{"cmd": "guarded", "args": {"a": 2, "s": "adflt"}}
+{"cmd": "guarded", "args": {"a": 3, "s": "dfltb"}}
+{"cmd": "guarded", "args": {"a": 7, "s": "adfltb"}}

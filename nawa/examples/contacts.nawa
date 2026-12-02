@@ -1,0 +1,164 @@
+genome contacts
+
+# A small contact book. Version 2 of the Contact record split `email` into `user` and `domain`.
+
+type Parts
+  user: Str?
+  domain: Str?
+end
+
+type CmpState
+  i: Int
+  res: Int
+end
+
+schema Contact 1
+  name: Str
+  email: Str?
+  legacy_flag: Bool
+end
+
+schema Contact 2
+  full_name: Str
+  created: Str
+  user: Str?
+  domain: Str?
+  check len(full_name) >= 1
+  check not contains(user ?: "", "@")
+  check is_none(domain) or is_some(user)
+end
+
+fn split_email(email: Str?) -> Parts
+  return (when email is e
+    then (when index_of(e, "@") is i
+      then Parts{user: slice(e, 0, i), domain: slice(e, i + 1, len(e))}
+      else Parts{user: e, domain: none})
+    else Parts{user: none, domain: none})
+  example split_email("a@b") == Parts{user: "a", domain: "b"}
+  example split_email("ab") == Parts{user: "ab", domain: none}
+  example split_email(none) == Parts{user: none, domain: none}
+end
+
+fn join_email(user: Str?, domain: Str?) -> Str?
+  return (when user is u
+    then (when domain is d then some(u ++ "@" ++ d) else some(u))
+    else none)
+  example join_email("a", "b") == "a@b"
+  example join_email("a", none) == "a"
+  example join_email(none, none) == none
+end
+
+lens Contact 1 -> 2
+  why "version 2 splits email into user and domain and records a creation date"
+  up(o)
+    let p = split_email(o.email)
+    return Contact@2{full_name: o.name, created: "1970-01-01", user: p.user, domain: p.domain}
+  down(n)
+    return Contact@1{name: n.full_name, email: join_email(n.user, n.domain), legacy_flag: false}
+  up forgets legacy_flag
+  down forgets created
+  on_invalid quarantine
+  example up(Contact@1{name: "Sara", email: "sara@ex.com", legacy_flag: true}) == Contact@2{full_name: "Sara", created: "1970-01-01", user: "sara", domain: "ex.com"}
+  example down(Contact@2{full_name: "Sara", created: "2026-01-01", user: "sara", domain: "ex.com"}) == Contact@1{name: "Sara", email: "sara@ex.com", legacy_flag: false}
+end
+
+fn index_by_domain(cs: List[Contact]) -> Map[List[Str]]
+  return (fold m = map_empty() for c in cs do (
+    when c.domain is d
+      then map_put(m, d, append(map_get(m, d) ?: [], c.full_name))
+      else m))
+  example index_by_domain([
+    Contact{full_name: "Sara", created: "2026-01-01", user: "sara", domain: "ex.com"},
+    Contact{full_name: "Omar", created: "2026-01-02", user: "omar", domain: "ex.com"},
+    Contact{full_name: "Nour", created: "2026-01-03", user: none, domain: none}
+  ]) == map_put(map_empty(), "ex.com", ["Sara", "Omar"])
+end
+
+# Code point comparison written from first principles: it does not use the platform's string ordering.
+fn cp_cmp(a: Str, b: Str) -> Int
+  let cb = codes(b)
+  let st = (fold s = CmpState{i: 0, res: 0} for x in codes(a) do (
+    if s.res != 0 then s
+    else (when get(cb, s.i) is y
+      then CmpState{i: s.i + 1, res: cmp(x, y)}
+      else CmpState{i: s.i + 1, res: 1})))
+  return (if st.res != 0 then st.res else (if len(cb) > len(a) then -1 else 0))
+  example cp_cmp("ba", "ab") == 1
+  example cp_cmp("ab", "a") == 1
+  example cp_cmp("a", "ab") == -1
+  example cp_cmp("a", "a") == 0
+end
+
+fn insert_sorted(xs: List[Str], x: Str) -> List[Str]
+  return (for a in xs where cp_cmp(a, x) <= 0 yield a) ++ [x] ++ (for b in xs where cp_cmp(b, x) > 0 yield b)
+  example insert_sorted(["a", "c"], "b") == ["a", "b", "c"]
+end
+
+fn sorted_names(xs: List[Str]) -> List[Str]
+  return (fold acc = [] for x in xs do insert_sorted(acc, x))
+  example sorted_names(["b", "a", "b"]) == ["a", "b", "b"]
+  law "agrees with the platform sort" forall xs: List[Str] holds sorted_names(xs) == sort(xs)
+end
+
+gene names_in_domain(cs: List[Contact], index: Map[List[Str]], d: Str) -> List[Str]
+  why "indexed is fast but trusts the platform sort; scan is slow and compares code points itself"
+  allele indexed
+    return sort(map_get(index, d) ?: [])
+  allele scan safe
+    return sorted_names(for c in cs where c.domain == d yield c.full_name)
+end
+
+state
+  truth contacts: List[Contact] = []
+  derived by_domain: Map[List[Str]] = index_by_domain(contacts)
+end
+
+command add(record: Contact) -> Int
+  set contacts = append(contacts, record)
+  ok len(contacts)
+end
+
+command find_domain(d: Str) -> List[Str]
+  ok names_in_domain(contacts, by_domain, d)
+end
+
+command export() -> List[Contact]
+  ok (sort c in contacts by c.full_name, c.user ?: "", c.domain ?: "")
+end
+
+scenario "add, find and export"
+  add(Contact{full_name: "Sara", created: "2026-01-01", user: "sara", domain: "ex.com"}) => ok 1
+  add(Contact{full_name: "Omar", created: "2026-01-02", user: "omar", domain: "ex.org"}) => ok 2
+  add(Contact{full_name: "هاني", created: "2026-01-03", user: none, domain: none}) => ok 3
+  find_domain("ex.com") => ok ["Sara"]
+  find_domain("nowhere") => ok []
+  export() => ok [
+    Contact{full_name: "Omar", created: "2026-01-02", user: "omar", domain: "ex.org"},
+    Contact{full_name: "Sara", created: "2026-01-01", user: "sara", domain: "ex.com"},
+    Contact{full_name: "هاني", created: "2026-01-03", user: none, domain: none}]
+end
+
+scenario "bad records stop at the door"
+  add(Contact{full_name: "Bad", created: "2026-01-01", user: "bob@corp", domain: none}) => err invalid_input
+end
+
+# The two scenarios below were added because `nawa check --pin` reported five rules that no evidence defended.
+scenario "one character is a name, nothing is not"
+  add(Contact{full_name: "", created: "2026-01-01", user: none, domain: none}) => err invalid_input
+  add(Contact{full_name: "A", created: "2026-01-01", user: none, domain: none}) => ok 1
+end
+
+scenario "order inside a domain and ties in export"
+  add(Contact{full_name: "Amal", created: "2026-01-01", user: "b", domain: "ex.org"}) => ok 1
+  add(Contact{full_name: "Zed", created: "2026-01-02", user: "z", domain: "ex.com"}) => ok 2
+  add(Contact{full_name: "Amal", created: "2026-01-03", user: "b", domain: "ex.com"}) => ok 3
+  add(Contact{full_name: "Amal", created: "2026-01-04", user: "a", domain: "ex.org"}) => ok 4
+  find_domain("ex.com") => ok ["Amal", "Zed"]
+  export() => ok [
+    Contact{full_name: "Amal", created: "2026-01-04", user: "a", domain: "ex.org"},
+    Contact{full_name: "Amal", created: "2026-01-03", user: "b", domain: "ex.com"},
+    Contact{full_name: "Amal", created: "2026-01-01", user: "b", domain: "ex.org"},
+    Contact{full_name: "Zed", created: "2026-01-02", user: "z", domain: "ex.com"}]
+end
+
+expires "2028-01-10" signing_key "example entry: rotation date of the token signing key"

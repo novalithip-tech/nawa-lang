@@ -1,0 +1,100 @@
+genome reading_list
+
+# Version 1 has shipped and never changes. Its tags field is comma-separated text; empty text means no tags.
+schema Book 1
+  title: Str
+  tags: Str
+end
+
+# Version 2 keeps the tags as a list and adds an optional rating.
+# The four checks refuse exactly the books that break R1, R2 or R4, and nothing else.
+schema Book 2
+  title: Str
+  tags: List[Str]
+  rating: Int?
+  check len(title) >= 1                              # R1: the title is not empty
+  check (rating ?: 1) >= 1 and (rating ?: 1) <= 5    # R2: a rating, when present, is 1 to 5
+  check all t in tags where not contains(t, ",")     # R4: a comma inside a tag would split that tag after a rollback
+  check tags != [""]                                 # R4: a single empty tag rolls back to empty text, which means no tags
+end
+
+lens Book 1 -> 2
+  why "version 2 stores the tags as a list instead of comma-separated text and adds an optional rating"
+  up(o)
+    return Book@2{title: o.title, tags: (if o.tags != "" then split(o.tags, ",") else []), rating: none}
+  down(n)
+    return Book@1{title: n.title, tags: join(n.tags, ",")}
+  down forgets rating
+  on_invalid quarantine
+  example up(Book@1{title: "Dune", tags: "scifi,classic"}) == Book@2{title: "Dune", tags: ["scifi", "classic"], rating: none}
+  example up(Book@1{title: "Atlas", tags: ""}) == Book@2{title: "Atlas", tags: [], rating: none}
+  example up(Book@1{title: "Solo", tags: "history"}) == Book@2{title: "Solo", tags: ["history"], rating: none}
+  example up(Book@1{title: "Odd", tags: "a,, b ,"}) == Book@2{title: "Odd", tags: ["a", "", " b ", ""], rating: none}
+  example down(Book@2{title: "Dune", tags: ["scifi", "classic"], rating: 5}) == Book@1{title: "Dune", tags: "scifi,classic"}
+  example down(Book@2{title: "Atlas", tags: [], rating: none}) == Book@1{title: "Atlas", tags: ""}
+  example down(Book@2{title: "Odd", tags: ["a", "", " b ", ""], rating: 3}) == Book@1{title: "Odd", tags: "a,, b ,"}
+end
+
+state
+  truth books: List[Book] = []
+end
+
+command add(book: Book) -> Int
+  set books = append(books, book)
+  ok len(books)
+end
+
+command list_titles() -> List[Str]
+  ok sort(for b in books yield b.title)
+end
+
+command tagged(tag: Str) -> List[Str]
+  ok sort(for b in books where contains(b.tags, tag) yield b.title)
+end
+
+command export_v1() -> List[Book@1]
+  ok (for b in books yield migrate_down(b, 1))
+end
+
+command export_v2() -> List[Book]
+  ok books
+end
+
+scenario "add, list, tagged, export"
+  add(Book{title: "Dune", tags: ["scifi", "classic"], rating: 5}) => ok 1
+  add(Book{title: "Atlas", tags: [], rating: none}) => ok 2
+  add(Book{title: "Cosmos", tags: ["science", "classics"], rating: 1}) => ok 3
+  list_titles() => ok ["Atlas", "Cosmos", "Dune"]
+  tagged("classic") => ok ["Dune"]
+  tagged("sci") => ok []
+  export_v1() => ok [Book@1{title: "Dune", tags: "scifi,classic"}, Book@1{title: "Atlas", tags: ""}, Book@1{title: "Cosmos", tags: "science,classics"}]
+  export_v2() => ok [Book{title: "Dune", tags: ["scifi", "classic"], rating: 5}, Book{title: "Atlas", tags: [], rating: none}, Book{title: "Cosmos", tags: ["science", "classics"], rating: 1}]
+end
+
+scenario "add refuses books that break R1, R2 or R4"
+  add(Book{title: "", tags: [], rating: none}) => err invalid_input
+  add(Book{title: "Dune", tags: [], rating: 0}) => err invalid_input
+  add(Book{title: "Dune", tags: [], rating: 6}) => err invalid_input
+  add(Book{title: "Dune", tags: [], rating: -1}) => err invalid_input
+  add(Book{title: "Dune", tags: ["a,b"], rating: none}) => err invalid_input
+  add(Book{title: "Dune", tags: ["a", ","], rating: 3}) => err invalid_input
+  add(Book{title: "Dune", tags: [""], rating: none}) => err invalid_input
+  export_v2() => ok []
+  add(Book{title: "Dune", tags: [], rating: 3}) => ok 1
+end
+
+scenario "odd books that survive a rollback are accepted"
+  add(Book{title: " ", tags: ["", ""], rating: none}) => ok 1
+  add(Book{title: "apple", tags: ["a", ""], rating: 2}) => ok 2
+  add(Book{title: "Zebra", tags: [" a ", "A"], rating: 4}) => ok 3
+  add(Book{title: "\u{1F600} joy", tags: ["\u{1F4DA}", "a"], rating: 5}) => ok 4
+  add(Book{title: "\u{FB01}ne", tags: ["a\u{060C}b"], rating: none}) => ok 5
+  add(Book{title: "\u{0643}\u{062A}\u{0627}\u{0628}", tags: ["\u{0633}\u{0641}\u{0631}", "a"], rating: 1}) => ok 6
+  add(Book{title: "apple", tags: ["a", "a"], rating: none}) => ok 7
+  list_titles() => ok [" ", "Zebra", "apple", "apple", "\u{0643}\u{062A}\u{0627}\u{0628}", "\u{FB01}ne", "\u{1F600} joy"]
+  tagged("a") => ok ["apple", "apple", "\u{0643}\u{062A}\u{0627}\u{0628}", "\u{1F600} joy"]
+  tagged("") => ok [" ", "apple"]
+  tagged("A") => ok ["Zebra"]
+  tagged(" a") => ok []
+  export_v1() => ok [Book@1{title: " ", tags: ","}, Book@1{title: "apple", tags: "a,"}, Book@1{title: "Zebra", tags: " a ,A"}, Book@1{title: "\u{1F600} joy", tags: "\u{1F4DA},a"}, Book@1{title: "\u{FB01}ne", tags: "a\u{060C}b"}, Book@1{title: "\u{0643}\u{062A}\u{0627}\u{0628}", tags: "\u{0633}\u{0641}\u{0631},a"}, Book@1{title: "apple", tags: "a,a"}]
+end

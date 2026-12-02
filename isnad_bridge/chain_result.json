@@ -1,0 +1,230 @@
+[
+ {
+  "variant": "intact",
+  "kernel": null,
+  "nawa_py": null,
+  "nawa_js": null
+ },
+ {
+  "variant": "edit_payload@463",
+  "kernel": "463:id",
+  "nawa_py": "463:id",
+  "nawa_js": "463:id"
+ },
+ {
+  "variant": "edit_payload@573",
+  "kernel": "573:id",
+  "nawa_py": "573:id",
+  "nawa_js": "573:id"
+ },
+ {
+  "variant": "edit_payload@476",
+  "kernel": "476:id",
+  "nawa_py": "476:id",
+  "nawa_js": "476:id"
+ },
+ {
+  "variant": "edit_payload@462",
+  "kernel": "462:id",
+  "nawa_py": "462:id",
+  "nawa_js": "462:id"
+ },
+ {
+  "variant": "edit_payload@520",
+  "kernel": "520:id",
+  "nawa_py": "520:id",
+  "nawa_js": "520:id"
+ },
+ {
+  "variant": "edit_payload@601",
+  "kernel": "601:id",
+  "nawa_py": "601:id",
+  "nawa_js": "601:id"
+ },
+ {
+  "variant": "edit_payload@194",
+  "kernel": "194:id",
+  "nawa_py": "194:id",
+  "nawa_js": "194:id"
+ },
+ {
+  "variant": "edit_payload@189",
+  "kernel": "189:id",
+  "nawa_py": "189:id",
+  "nawa_js": "189:id"
+ },
+ {
+  "variant": "edit_payload@524",
+  "kernel": "524:id",
+  "nawa_py": "524:id",
+  "nawa_js": "524:id"
+ },
+ {
+  "variant": "edit_payload@487",
+  "kernel": "487:id",
+  "nawa_py": "487:id",
+  "nawa_js": "487:id"
+ },
+ {
+  "variant": "edit_payload@644",
+  "kernel": "644:id",
+  "nawa_py": "644:id",
+  "nawa_js": "644:id"
+ },
+ {
+  "variant": "edit_payload@628",
+  "kernel": "628:id",
+  "nawa_py": "628:id",
+  "nawa_js": "628:id"
+ },
+ {
+  "variant": "swap@191",
+  "kernel": "191:seq",
+  "nawa_py": "191:seq",
+  "nawa_js": "191:seq"
+ },
+ {
+  "variant": "swap@97",
+  "kernel": "97:seq",
+  "nawa_py": "97:seq",
+  "nawa_js": "97:seq"
+ },
+ {
+  "variant": "swap@458",
+  "kernel": "458:seq",
+  "nawa_py": "458:seq",
+  "nawa_js": "458:seq"
+ },
+ {
+  "variant": "swap@311",
+  "kernel": "311:seq",
+  "nawa_py": "311:seq",
+  "nawa_js": "311:seq"
+ },
+ {
+  "variant": "swap@146",
+  "kernel": "146:seq",
+  "nawa_py": "146:seq",
+  "nawa_js": "146:seq"
+ },
+ {
+  "variant": "swap@93",
+  "kernel": "93:seq",
+  "nawa_py": "93:seq",
+  "nawa_js": "93:seq"
+ },
+ {
+  "variant": "delete@551",
+  "kernel": "551:seq",
+  "nawa_py": "551:seq",
+  "nawa_js": "551:seq"
+ },
+ {
+  "variant": "delete@649",
+  "kernel": "649:seq",
+  "nawa_py": "649:seq",
+  "nawa_js": "649:seq"
+ },
+ {
+  "variant": "delete@42",
+  "kernel": "42:seq",
+  "nawa_py": "42:seq",
+  "nawa_js": "42:seq"
+ },
+ {
+  "variant": "delete@609",
+  "kernel": "609:seq",
+  "nawa_py": "609:seq",
+  "nawa_js": "609:seq"
+ },
+ {
+  "variant": "delete@405",
+  "kernel": "405:seq",
+  "nawa_py": "405:seq",
+  "nawa_js": "405:seq"
+ },
+ {
+  "variant": "delete@463",
+  "kernel": "463:seq",
+  "nawa_py": "463:seq",
+  "nawa_js": "463:seq"
+ },
+ {
+  "variant": "bad_prev@670",
+  "kernel": "670:prev",
+  "nawa_py": "670:prev",
+  "nawa_js": "670:prev"
+ },
+ {
+  "variant": "bad_prev@631",
+  "kernel": "631:prev",
+  "nawa_py": "631:prev",
+  "nawa_js": "631:prev"
+ },
+ {
+  "variant": "bad_prev@666",
+  "kernel": "666:prev",
+  "nawa_py": "666:prev",
+  "nawa_js": "666:prev"
+ },
+ {
+  "variant": "bad_prev@162",
+  "kernel": "162:prev",
+  "nawa_py": "162:prev",
+  "nawa_js": "162:prev"
+ },
+ {
+  "variant": "bad_seq@638",
+  "kernel": "638:seq",
+  "nawa_py": "638:seq",
+  "nawa_js": "638:seq"
+ },
+ {
+  "variant": "bad_seq@15",
+  "kernel": "15:seq",
+  "nawa_py": "15:seq",
+  "nawa_js": "15:seq"
+ },
+ {
+  "variant": "bad_seq@541",
+  "kernel": "541:seq",
+  "nawa_py": "541:seq",
+  "nawa_js": "541:seq"
+ },
+ {
+  "variant": "bad_seq@64",
+  "kernel": "64:seq",
+  "nawa_py": "64:seq",
+  "nawa_js": "64:seq"
+ },
+ {
+  "variant": "truncate_to_0",
+  "kernel": null,
+  "nawa_py": null,
+  "nawa_js": null
+ },
+ {
+  "variant": "truncate_to_1",
+  "kernel": null,
+  "nawa_py": null,
+  "nawa_js": null
+ },
+ {
+  "variant": "truncate_to_350",
+  "kernel": null,
+  "nawa_py": null,
+  "nawa_js": null
+ },
+ {
+  "variant": "append_forged_with_valid_hash",
+  "kernel": null,
+  "nawa_py": null,
+  "nawa_js": null
+ },
+ {
+  "variant": "rewrite_history_and_rehash@400",
+  "kernel": null,
+  "nawa_py": null,
+  "nawa_js": null
+ }
+]

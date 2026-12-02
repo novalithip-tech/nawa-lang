@@ -1,0 +1,12 @@
+Nawa, ISNAD bridge and survival tools
+Copyright 2026 I. A. E. Hani (ORCID 0009-0000-0607-2089), Novalith Holdings OU
+
+This product was conceived and directed by I. A. E. Hani. Code, experiments and text were produced with
+Claude (Anthropic) models acting as research assistant under the author's direction.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). Under section 4(d) of that license, any
+redistribution of this work or of a work derived from it must keep this NOTICE file, and so this attribution.
+Please cite the work as given in CITATION.cff.
+
+First published on https://platform.ethtopology.com/nawa on 2026-12-02. The sha256 of the release archive is
+time stamped (RFC 3161, freetsa.org, and the platform's own stamp service).

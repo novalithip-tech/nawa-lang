@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Nawa, ISNAD bridge and survival tools: a research prototype"
+version: "0.2.1"
+date-released: "2026-12-02"
+authors:
+  - family-names: "Hani"
+    given-names: "I. A. E."
+    orcid: "https://orcid.org/0009-0000-0607-2089"
+    affiliation: "Novalith Holdings OÜ"
+license: "Apache-2.0"
+url: "https://platform.ethtopology.com/nawa"

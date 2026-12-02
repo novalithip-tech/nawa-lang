@@ -1,0 +1,21 @@
+genome b02
+
+type H
+  h: Str
+  n: Str
+  n_len: Int
+end
+
+state
+  truth k: Int = 0
+end
+
+command probe(s: Str) -> H
+  set k = k + 1
+  ok H{h: sha256(s), n: nfc(s), n_len: len(nfc(s))}
+end
+
+scenario "known values"
+  probe("") => ok H{h: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", n: "", n_len: 0}
+  probe("e\u{301}") => ok H{h: "bf12767b0f2a56b2190075bae8169f656e3ce8d6357d4aff184bc6c7ea48f9f6", n: "\u{E9}", n_len: 1}
+end

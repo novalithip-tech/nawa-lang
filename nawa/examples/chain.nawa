@@ -1,0 +1,83 @@
+genome chain
+
+# Three released versions of one record, so every upgrade and rollback crosses two lenses.
+
+schema Task 1
+  title: Str
+  done: Bool
+end
+
+schema Task 2
+  title: Str
+  status: Str
+  check len(title) >= 1
+  check status == "open" or status == "done"
+end
+
+schema Task 3
+  title: Str
+  status: Str
+  priority: Int
+  check len(title) >= 1
+  check status == "open" or status == "done"
+  check priority >= 1 and priority <= 3
+end
+
+lens Task 1 -> 2
+  why "a yes or no flag became a named status"
+  up(o)
+    return Task@2{title: o.title, status: (if o.done then "done" else "open")}
+  down(n)
+    return Task@1{title: n.title, done: n.status == "done"}
+  on_invalid quarantine
+  example up(Task@1{title: "a", done: true}) == Task@2{title: "a", status: "done"}
+  example up(Task@1{title: "a", done: false}) == Task@2{title: "a", status: "open"}
+  example down(Task@2{title: "a", status: "open"}) == Task@1{title: "a", done: false}
+end
+
+lens Task 2 -> 3
+  why "tasks got a priority; old tasks start in the middle"
+  up(o)
+    return Task@3{title: o.title, status: o.status, priority: 2}
+  down(n)
+    return Task@2{title: n.title, status: n.status}
+  down forgets priority
+  example up(Task@2{title: "a", status: "open"}) == Task@3{title: "a", status: "open", priority: 2}
+  example down(Task@3{title: "a", status: "done", priority: 3}) == Task@2{title: "a", status: "done"}
+end
+
+state
+  truth tasks: List[Task] = []
+end
+
+command add(task: Task) -> Int
+  set tasks = append(tasks, task)
+  ok len(tasks)
+end
+
+command urgent_first() -> List[Str]
+  ok (for t in (sort x in tasks by 0 - x.priority, x.title) yield t.title)
+end
+
+command export_v1() -> List[Task@1]
+  ok (for t in tasks yield migrate_down(t, 1))
+end
+
+command export_v2() -> List[Task@2]
+  ok (for t in tasks yield migrate_down(t, 2))
+end
+
+scenario "three tasks through every door"
+  add(Task{title: "b", status: "open", priority: 1}) => ok 1
+  add(Task{title: "c", status: "open", priority: 3}) => ok 2
+  add(Task{title: "a", status: "done", priority: 3}) => ok 3
+  urgent_first() => ok ["a", "c", "b"]
+  export_v1() => ok [Task@1{title: "b", done: false}, Task@1{title: "c", done: false}, Task@1{title: "a", done: true}]
+  export_v2() => ok [Task@2{title: "b", status: "open"}, Task@2{title: "c", status: "open"}, Task@2{title: "a", status: "done"}]
+  add(Task{title: "", status: "open", priority: 1}) => err invalid_input
+  add(Task{title: "x", status: "later", priority: 1}) => err invalid_input
+  add(Task{title: "x", status: "open", priority: 0}) => err invalid_input
+  add(Task{title: "x", status: "open", priority: 4}) => err invalid_input
+  add(Task{title: "x", status: "done", priority: 1}) => ok 4
+  add(Task{title: "y", status: "open", priority: 3}) => ok 5
+end

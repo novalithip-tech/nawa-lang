@@ -1,0 +1,26 @@
+All figures are from my runs, none from memory. Probes: /tmp/review_work.
+
+REPRODUCED: final_evidence.py rewrote FINAL_EVIDENCE.json identically except the two timestamps; every number in CLAIMS.md matches.
+
+1. C6 "correctness is a tie" is unsupported.
+(a) The hostile-input test measures the runtime: a Nawa program without checks, which the checker rejects, scores 36 of 36 (judge 38 of 47).
+(b) The judge is at ceiling: the 34-line hidden/careful_py scores 47.
+(c) Nine loads with one good and one malformed record in valid JSON (e.g. a field 1.5): all three Nawa apps, on both executors, refuse the whole load in 6, breaking R6. Python apps pass 8; the ninth (lone surrogate) is debatable.
+
+2. The checker accepted 3 of my 6 single-fault variants of contacts.nawa:
+- add with take(append(contacts, record), 100), the author's mutant H4 without its `if`: no diagnostic, even with --pin. At run time adds 101 to 103 reply ok 100 and are dropped.
+- a rename command that can store an empty name: accepted at the default seed and 28 of 40 others. Stored, then quarantined on reload.
+- the same cap inside a derived expression: no E-COVERAGE; --pin only warns.
+Rejected: trim in lens up, case-insensitive fast allele (35 of 40 seeds), schema inside a type. Cause: 122 pool strings of at most 40 code points, sequences up to 23 commands. No false rejection, crash or E-INTERNAL.
+
+3. C6 cost is confounded. Python authors wrote protocol, validation, load, quarantine, plus 1,181, 1,140 and 1,089 lines of self-tests excluded from "430". Nawa authors received a runtime (814 lines), a checker (2,182) and a worked example closely matching the task: 29 of 44 non-evidence lines are identical in all three Nawa programs.
+
+4. C2 is in-sample. 16 of 44 mutants are not behavioural faults (type errors, removed evidence, dates); of 28 behavioural, 22 then 26 are rejected. H4 is rejected only by E-COVERAGE on its injected `if`. The earlier build (nawa_v0a.py) rejects 36, missing E1 and D3. Pin's 5 unpinned items are exactly survivors A1, A5, H1, E4. Survivors are described honestly.
+
+5. The header "everything was produced by final_evidence.py" is false: C9, C10, agent costs and port_runs.log are static files; "36" and C8b's "2 differences" are not produced. By hand I reproduced C9, C10, 36 and those 2.
+
+6. Pin counts any diagnostic as noticed; none of 90 replayed variants relied on E-COVERAGE, E-GEN or E-INTERNAL alone.
+
+VERDICT. Supported: C1, C3, C4, C7, C8, C8b, C8c, C9, C10. Weaker wording: C2; C5 (hostile-input result is the runtime's; authors got REFERENCE_v0a.md); C6 cost. Wrong: C6 "tie" and the header.
+
+NOT CHECKED: agent independence, hand-entered token and time figures, Go and JavaScript sources, conformance generator, parser, type checker.

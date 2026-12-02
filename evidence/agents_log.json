@@ -1,0 +1,80 @@
+{
+ "agents": {
+  "nawa_author1": {
+   "tokens": 135137,
+   "tool_uses": 8,
+   "ms": 651528,
+   "lines": 143
+  },
+  "nawa_author2": {
+   "tokens": 129703,
+   "tool_uses": 8,
+   "ms": 610588,
+   "lines": 99
+  },
+  "nawa_author3": {
+   "tokens": 130186,
+   "tool_uses": 7,
+   "ms": 612402,
+   "lines": 100
+  },
+  "python_b1": {
+   "tokens": 256135,
+   "tool_uses": 42,
+   "ms": 2193521,
+   "lines": 377
+  },
+  "python_b2": {
+   "tokens": 261326,
+   "tool_uses": 43,
+   "ms": 2083018,
+   "lines": 498
+  },
+  "python_b3": {
+   "tokens": 210883,
+   "tool_uses": 19,
+   "ms": 1597983,
+   "lines": 414
+  },
+  "d2_go": {
+   "tokens": 267822,
+   "tool_uses": 40,
+   "ms": 1937424,
+   "lines": 1401
+  },
+  "js_port": {
+   "tokens": 473002,
+   "tool_uses": 77,
+   "ms": 2758814,
+   "lines": 1728
+  },
+  "reviewer": {
+   "tokens": 296421,
+   "tool_uses": 58,
+   "ms": 1817506,
+   "lines": 0
+  }
+ },
+ "total_tokens_seven_agents": 1391192,
+ "mean_tokens": {
+  "nawa": 131675.3,
+  "python": 242781.3,
+  "nawa_over_python": 0.542
+ },
+ "mean_tool_uses": {
+  "nawa": 7.7,
+  "python": 34.7,
+  "nawa_over_python": 0.221
+ },
+ "mean_ms": {
+  "nawa": 624839.3,
+  "python": 1958174.0,
+  "nawa_over_python": 0.319
+ },
+ "mean_lines": {
+  "nawa": 114.0,
+  "python": 429.7,
+  "nawa_over_python": 0.265
+ },
+ "total_tokens_nine_agents": 2160615
+}

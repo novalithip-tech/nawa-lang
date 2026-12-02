@@ -1,0 +1,126 @@
+{
+ "fraction in a field": {
+  "nawa1_py": "invalid_message",
+  "nawa1_js": "invalid_message",
+  "python1": {
+   "loaded": 1,
+   "quarantined": 1
+  },
+  "nawa2_py": "invalid_message",
+  "nawa2_js": "invalid_message",
+  "python2": {
+   "loaded": 1,
+   "quarantined": 1
+  },
+  "nawa3_py": "invalid_message",
+  "nawa3_js": "invalid_message",
+  "python3": {
+   "loaded": 1,
+   "quarantined": 1
+  }
+ },
+ "exponent number": {
+  "nawa1_py": "invalid_message",
+  "nawa1_js": "invalid_message",
+  "python1": {
+   "loaded": 1,
+   "quarantined": 1
+  },
+  "nawa2_py": "invalid_message",
+  "nawa2_js": "invalid_message",
+  "python2": {
+   "loaded": 1,
+   "quarantined": 1
+  },
+  "nawa3_py": "invalid_message",
+  "nawa3_js": "invalid_message",
+  "python3": {
+   "loaded": 1,
+   "quarantined": 1
+  }
+ },
+ "duplicate key in record": {
+  "nawa1_py": "invalid_message",
+  "nawa1_js": "invalid_message",
+  "python1": {
+   "loaded": 1,
+   "quarantined": 1
+  },
+  "nawa2_py": "invalid_message",
+  "nawa2_js": "invalid_message",
+  "python2": {
+   "loaded": 1,
+   "quarantined": 1
+  },
+  "nawa3_py": "invalid_message",
+  "nawa3_js": "invalid_message",
+  "python3": {
+   "loaded": 1,
+   "quarantined": 1
+  }
+ },
+ "deeply nested value": {
+  "nawa1_py": "invalid_message",
+  "nawa1_js": "invalid_message",
+  "python1": {
+   "loaded": 1,
+   "quarantined": 1
+  },
+  "nawa2_py": "invalid_message",
+  "nawa2_js": "invalid_message",
+  "python2": {
+   "loaded": 1,
+   "quarantined": 1
+  },
+  "nawa3_py": "invalid_message",
+  "nawa3_js": "invalid_message",
+  "python3": {
+   "loaded": 1,
+   "quarantined": 1
+  }
+ },
+ "number too large": {
+  "nawa1_py": {
+   "loaded": 1,
+   "quarantined": 1,
+   "restored": 0
+  },
+  "nawa1_js": {
+   "loaded": 1,
+   "quarantined": 1,
+   "restored": 0
+  },
+  "python1": {
+   "loaded": 1,
+   "quarantined": 1
+  },
+  "nawa2_py": {
+   "loaded": 1,
+   "quarantined": 1,
+   "restored": 0
+  },
+  "nawa2_js": {
+   "loaded": 1,
+   "quarantined": 1,
+   "restored": 0
+  },
+  "python2": {
+   "loaded": 1,
+   "quarantined": 1
+  },
+  "nawa3_py": {
+   "loaded": 1,
+   "quarantined": 1,
+   "restored": 0
+  },
+  "nawa3_js": {
+   "loaded": 1,
+   "quarantined": 1,
+   "restored": 0
+  },
+  "python3": {
+   "loaded": 1,
+   "quarantined": 1
+  }
+ }
+}

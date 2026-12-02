@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nawa-lang"
+version = "0.2.1"
+description = "Nawa: a small total language for the data and command core of apps, written for AI authors; checker, executor and lenscheck."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+authors = [{name = "I. A. E. Hani"}]
+keywords = ["programming language", "AI code generation", "schema migration", "lenses", "verification"]
+classifiers = ["License :: OSI Approved :: Apache Software License", "Programming Language :: Python :: 3", "Development Status :: 3 - Alpha"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://platform.ethtopology.com/nawa"
+Source = "https://github.com/novalithip-tech/nawa-lang"
+
+[project.scripts]
+nawa-check = "nawa_cli:check"
+nawa-run = "nawa_cli:run"
+lenscheck = "nawa_cli:lenscheck"
+
+[tool.setuptools]
+package-dir = {"" = "nawa"}
+py-modules = ["nawa", "ribosome", "lenscheck", "nawa_cli"]

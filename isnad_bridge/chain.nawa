@@ -1,0 +1,56 @@
+genome isnad_chain
+
+# check_chain of isnad-rules/0.7 written in Nawa (v0.2, uses the builtin sha256).
+# The host gives each event as seq, id, prev and body, where body is the canonical JSON of the event without
+# its id (the kernel's canon). Building that text and the safe-number check stay outside Nawa.
+
+type Ev
+  seq: Int
+  id: Str
+  prev: Str
+  body: Str
+end
+
+type Br
+  i: Int
+  prev: Str
+  bad: Str?
+end
+
+fn why(e: Ev, i: Int, prev: Str) -> Str?
+  return (if e.seq != i then some("seq")
+    else (if e.prev != prev then some("prev")
+    else (if sha256(e.body) != e.id then some("id") else none)))
+  example why(Ev{seq: 1, id: "x", prev: "p", body: ""}, 0, "p") == "seq"
+  example why(Ev{seq: 0, id: "x", prev: "q", body: ""}, 0, "p") == "prev"
+  example why(Ev{seq: 0, id: "x", prev: "p", body: ""}, 0, "p") == "id"
+  example why(Ev{seq: 0, id: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", prev: "p", body: ""}, 0, "p") == none
+end
+
+# First break as "SEQ:REASON", or none when the whole chain holds.
+fn chain_break(evs: List[Ev]) -> Str?
+  let zero = "0000000000000000000000000000000000000000000000000000000000000000"
+  let st = (fold acc = Br{i: 0, prev: zero, bad: none} for e in evs do (
+    if is_some(acc.bad) then acc
+    else (when why(e, acc.i, acc.prev) is w
+      then acc with {bad: some(to_str(acc.i) ++ ":" ++ w)}
+      else Br{i: acc.i + 1, prev: e.id, bad: none})))
+  return st.bad
+  example chain_break([]) == none
+  example chain_break([Ev{seq: 0, id: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", prev: "0000000000000000000000000000000000000000000000000000000000000000", body: ""}]) == none
+  example chain_break([Ev{seq: 0, id: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", prev: "0000000000000000000000000000000000000000000000000000000000000000", body: ""}, Ev{seq: 5, id: "x", prev: "y", body: ""}, Ev{seq: 9, id: "x", prev: "y", body: ""}]) == "1:seq"
+end
+
+state
+  truth checked: Int = 0
+end
+
+command check(events: List[Ev]) -> Str?
+  set checked = checked + 1
+  ok chain_break(events)
+end
+
+scenario "empty and broken"
+  check([]) => ok none
+  check([Ev{seq: 0, id: "a", prev: "0000000000000000000000000000000000000000000000000000000000000000", body: "x"}]) => ok "0:id"
+end

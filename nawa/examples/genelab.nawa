@@ -1,0 +1,70 @@
+genome genelab
+
+# Conformance program for the corners of genes: resource limits inside alleles, nested gene calls,
+# gene calls inside conditions and inside the rebuild of derived state.
+
+gene dbl(s: Str) -> Str
+  why "both alleles can hit the size limit"
+  allele fast
+    return s ++ s
+  allele slow safe
+    return s ++ s
+end
+
+gene srt(xs: List[Str]) -> List[Str]
+  why "fast trusts the platform sort; slow inserts by code point comparison"
+  allele fast
+    return sort(xs)
+  allele slow safe
+    return (fold acc = [] for x in xs do ((for a in acc where cmp(a, x) <= 0 yield a) ++ [x] ++ (for b in acc where cmp(b, x) > 0 yield b)))
+end
+
+gene outer(xs: List[Str]) -> List[Str]
+  why "each allele calls another gene"
+  allele direct
+    return srt(xs)
+  allele reversed safe
+    return srt(reverse(xs))
+end
+
+state
+  truth notes: List[Str] = []
+  derived sorted_notes: List[Str] = srt(notes)
+end
+
+command note(s: Str) -> Int
+  set notes = append(notes, s)
+  ok len(sorted_notes)
+end
+
+command q_any(xs: List[Str]) -> Bool
+  ok any x in xs where len(dbl(x)) > 4
+end
+
+command q_all(xs: List[Str]) -> Bool
+  ok all x in xs where len(dbl(x)) > 4
+end
+
+command q_find(xs: List[Str]) -> Str?
+  ok find x in xs where len(dbl(x)) > 4
+end
+
+command q_count(xs: List[Str]) -> Int
+  ok count x in xs where len(dbl(x)) > 4
+end
+
+command q_and(a: Str, b: Str) -> Bool
+  ok len(dbl(a)) > 4 and len(dbl(b)) > 4
+end
+
+command q_or(a: Str, b: Str) -> Bool
+  ok len(dbl(a)) > 4 or len(dbl(b)) > 4
+end
+
+command nest(xs: List[Str]) -> List[Str]
+  ok outer(xs)
+end
+
+command view() -> List[Str]
+  ok sorted_notes
+end
