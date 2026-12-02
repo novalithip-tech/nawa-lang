@@ -1,0 +1,19 @@
+name: bootstrap
+on:
+  push:
+    paths: [".github/workflows/bootstrap.yml"]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch the release source from the author's platform and check its sha256
+        run: |
+          curl -fsSL -o /tmp/src.zip https://platform.ethtopology.com/nawa/nawa-lang-0.2.1-source.zip
+          echo "f7d5c91d8a2f200dc1526d972ee14dbb1aece1fc326a4ab3d8cb042a167c364d  /tmp/src.zip" | sha256sum -c -
+          unzip -o -q /tmp/src.zip -d .
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Nawa 0.2.1: language, executors, ISNAD bridge, survival tools, ISNAD verifier 0.7, evidence (Apache-2.0)"
